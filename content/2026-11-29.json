@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "I'm not gonna push myself today.",
+      "meaning": "오늘은 무리하지 않을 거야. 몸 상태가 안 좋거나 쉬어야 할 때 자연스럽게 쓰는 표현.",
+      "example": "I'm not gonna push myself today — my knee's been acting up all week.",
+      "example_kr": "오늘은 무리하지 않을 거야 — 무릎이 일주일 내내 말썽이었거든."
+    },
+    {
+      "pattern": "It's been bothering me for a while.",
+      "meaning": "한동안 계속 신경 쓰였어 / 불편했어. 통증이나 걱정거리가 지속될 때 쓰는 구어체 표현.",
+      "example": "This shoulder's been bothering me for a while, so I finally made an appointment.",
+      "example_kr": "이 어깨가 한동안 계속 불편했는데, 결국 예약을 잡았어."
+    },
+    {
+      "pattern": "You should get that checked out.",
+      "meaning": "그거 검사 받아봐야 해. 상대방의 몸 상태를 걱정하며 병원 방문을 권유할 때 쓰는 표현.",
+      "example": "That cough has lasted way too long — you should really get that checked out.",
+      "example_kr": "그 기침이 너무 오래됐잖아 — 진짜로 검사 받아봐야 해."
+    },
+    {
+      "pattern": "주어 + have/has + been + feeling + 형용사 + ever since + 주어 + 동사(과거)",
+      "meaning": "~한 이후로 계속 (상태)하게 느끼고 있다. 특정 사건 이후 지속되는 신체·감정 상태를 표현하는 패턴.",
+      "example": "She's been feeling lightheaded ever since she skipped lunch.",
+      "example_kr": "그녀는 점심을 거른 이후로 계속 어지러움을 느끼고 있어."
+    },
+    {
+      "pattern": "The more + 주어 + 동사원형, the sooner + 주어 + will + 동사원형",
+      "meaning": "~하면 할수록 더 빨리 ~하게 될 것이다. 행동의 결과나 회복 속도를 강조할 때 쓰는 비교급 패턴.",
+      "example": "The more you stay consistent with your workouts, the sooner you'll see results.",
+      "example_kr": "운동을 꾸준히 할수록, 더 빨리 결과를 보게 될 거야."
+    }
+  ],
+  "words": [
+    {
+      "word": "ache",
+      "phonetic": "/eɪk/",
+      "meaning": "(지속적으로) 쑤시다, 욱신거리다; 통증",
+      "example": "After the long hike, every muscle in my body began to ache.",
+      "example_kr": "긴 하이킹 후에 몸의 모든 근육이 쑤시기 시작했어."
+    },
+    {
+      "word": "convalescent",
+      "phonetic": "/ˌkɒnvəˈlesənt/",
+      "meaning": "회복 중인 (사람); 병후 조리 중인",
+      "example": "He stayed at a convalescent facility for two weeks after the surgery.",
+      "example_kr": "그는 수술 후 2주 동안 요양 시설에 머물렀어."
+    },
+    {
+      "word": "numb out",
+      "phonetic": "/nʌm aʊt/",
+      "meaning": "감각이 무뎌지다; 감정을 무감각하게 만들다",
+      "example": "Some people numb out with TV instead of actually dealing with stress.",
+      "example_kr": "어떤 사람들은 스트레스를 실제로 해결하는 대신 TV로 감각을 무뎌지게 해."
+    },
+    {
+      "word": "vigorous",
+      "phonetic": "/ˈvɪɡərəs/",
+      "meaning": "격렬한, 활기 넘치는 (운동·활동에 자주 쓰임)",
+      "example": "Vigorous exercise three times a week can significantly improve your cardiovascular health.",
+      "example_kr": "일주일에 세 번 격렬한 운동을 하면 심혈관 건강을 크게 향상시킬 수 있어."
+    },
+    {
+      "word": "winded",
+      "phonetic": "/ˈwɪndɪd/",
+      "meaning": "숨이 차다, 헐떡이다",
+      "example": "I got completely winded just walking up three flights of stairs.",
+      "example_kr": "계단 세 층만 올라갔는데 완전히 숨이 찼어."
+    }
+  ]
+}
