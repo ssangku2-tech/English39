@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "That's a steal.",
+      "meaning": "완전 싸다, 거의 공짜나 다름없다 (가격이 너무 저렴해서 놀랄 때)",
+      "example": "A: This couch is only eighty bucks. B: That's a steal! Grab it before someone else does.",
+      "example_kr": "A: 이 소파 80달러밖에 안 해. B: 완전 싸다! 다른 사람이 채가기 전에 얼른 사."
+    },
+    {
+      "pattern": "It's really coming together.",
+      "meaning": "점점 모양이 잡혀가고 있다, 잘 되어가고 있다 (작업·프로젝트 등이 완성에 가까워질 때)",
+      "example": "A: How's the renovation going? B: Honestly, it's really coming together. The floors look amazing.",
+      "example_kr": "A: 리노베이션은 어떻게 돼가? B: 솔직히 점점 모양이 잡혀가고 있어. 바닥이 정말 멋지게 나왔거든."
+    },
+    {
+      "pattern": "We're in over our heads.",
+      "meaning": "우리 능력 밖의 일이다, 감당하기 어려운 상황에 처했다",
+      "example": "A: We thought we could redo the bathroom ourselves, but we're in over our heads. B: Maybe call a plumber.",
+      "example_kr": "A: 화장실을 직접 고칠 수 있을 줄 알았는데, 우리 능력 밖이에요. B: 배관공을 부르는 게 나을 것 같아요."
+    },
+    {
+      "pattern": "주어 + have/has + been + sitting + 형용사/상태 + for + 기간, and + 주어 + really need(s) to + 동사원형",
+      "meaning": "~한 상태로 오랫동안 방치되어 왔고, 이제 정말 ~해야 한다 (방치된 상황을 강조)",
+      "example": "That water heater has been sitting broken for three months, and we really need to get it replaced.",
+      "example_kr": "저 온수기는 세 달째 고장난 채로 방치되어 있었고, 이제 정말 교체해야 해."
+    },
+    {
+      "pattern": "주어 + might want to + 동사원형 + before + 주어 + end(s) up + ~ing",
+      "meaning": "~하기 전에 ~하는 게 나을 것 같다 (상대방에게 미리 조치를 취하도록 부드럽게 권고할 때)",
+      "example": "You might want to seal those gaps before you end up with a serious mold problem.",
+      "example_kr": "심각한 곰팡이 문제가 생기기 전에 저 틈새를 막아두는 게 나을 것 같아요."
+    }
+  ],
+  "words": [
+    {
+      "word": "peel back",
+      "phonetic": "/piːl bæk/",
+      "meaning": "(층·덮개 등을) 벗겨내다, 들어올리다",
+      "example": "We had to peel back the old wallpaper before painting.",
+      "example_kr": "페인트칠을 하기 전에 오래된 벽지를 벗겨내야 했어."
+    },
+    {
+      "word": "mildew",
+      "phonetic": "/ˈmɪlduː/",
+      "meaning": "곰팡이, 흰곰팡이",
+      "example": "There was mildew growing along the bathroom tiles.",
+      "example_kr": "욕실 타일 주변에 곰팡이가 피어 있었어."
+    },
+    {
+      "word": "fixture",
+      "phonetic": "/ˈfɪkstʃər/",
+      "meaning": "(배관·조명 등) 고정 설비",
+      "example": "The kitchen fixtures need to be replaced — they're way too outdated.",
+      "example_kr": "주방 설비를 교체해야 해. 너무 구식이거든."
+    },
+    {
+      "word": "damp",
+      "phonetic": "/dæmp/",
+      "meaning": "축축한, 습기 찬; 습기",
+      "example": "The basement walls felt damp after the heavy rain.",
+      "example_kr": "폭우가 내린 뒤 지하실 벽이 축축하게 느껴졌어."
+    },
+    {
+      "word": "tighten up",
+      "phonetic": "/ˈtaɪtən ʌp/",
+      "meaning": "(나사·규칙 등을) 조이다, 단단히 하다",
+      "example": "Can you tighten up those loose bolts on the shelf?",
+      "example_kr": "선반에 느슨한 볼트 좀 조여줄 수 있어?"
+    }
+  ]
+}
