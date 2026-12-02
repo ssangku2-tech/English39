@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Is that for here or to go?",
+      "meaning": "(카페·패스트푸드에서) 여기서 드실 건가요, 가져가실 건가요? — 주문 시 단골 질문이자 직원·손님 모두 쓰는 표현",
+      "example": "'Is that for here or to go?' 'To go, please — I'm kind of in a hurry.'",
+      "example_kr": "'여기서 드실 건가요, 포장하실 건가요?' '포장이요, 좀 급해서요.'"
+    },
+    {
+      "pattern": "Can I get a little more time to look at the menu?",
+      "meaning": "메뉴 좀 더 볼 수 있을까요? — 주문 전 시간을 달라고 자연스럽게 요청하는 구어 표현",
+      "example": "'Can I get a little more time to look at the menu? Everything sounds amazing.'",
+      "example_kr": "'메뉴 좀 더 볼 수 있을까요? 다 너무 맛있어 보여서요.'"
+    },
+    {
+      "pattern": "What's your take on that?",
+      "meaning": "그것에 대해 어떻게 생각해요? / 어떻게 보세요? — 상대방의 의견이나 추천을 가볍게 묻는 구어 표현",
+      "example": "'The pasta and the risotto both look good. What's your take on that?' 'Honestly? Go with the risotto.'",
+      "example_kr": "'파스타랑 리조또 둘 다 맛있어 보이는데, 어떻게 생각해요?' '솔직히요? 리조또 드세요.'"
+    },
+    {
+      "pattern": "주어 + have/has + been + 형용사 + enough to + 동사원형, even though + 주어 + 동사",
+      "meaning": "비록 ~하더라도 ~할 만큼 충분히 …해왔다 — 역접 상황에서 꾸준함이나 여유를 강조하는 패턴",
+      "example": "This place has been consistent enough to keep us coming back, even though the prices have gone up a lot.",
+      "example_kr": "가격이 많이 올랐음에도 불구하고, 이 가게는 우리가 계속 오게 만들 만큼 꾸준히 맛을 유지해왔어."
+    },
+    {
+      "pattern": "주어 + seem(s) + 형용사 + enough, but + 주어 + might want to + 동사원형 + before + 주어 + 동사",
+      "meaning": "~이 괜찮아 보이긴 하지만, ~하기 전에 …하는 게 좋을 수도 있다 — 가벼운 조언·주의를 덧붙일 때 쓰는 패턴",
+      "example": "The portion seems big enough, but you might want to ask if it comes with sides before you order.",
+      "example_kr": "양이 충분해 보이긴 하지만, 주문하기 전에 사이드가 포함되는지 물어보는 게 좋을 것 같아."
+    }
+  ],
+  "words": [
+    {
+      "word": "tangy",
+      "phonetic": "/ˈtæŋɡi/",
+      "meaning": "새콤한, 톡 쏘는 맛의",
+      "example": "The dressing has a really nice tangy flavor that goes well with the salad.",
+      "example_kr": "드레싱이 정말 새콤해서 샐러드랑 잘 어울려."
+    },
+    {
+      "word": "cater to",
+      "phonetic": "/ˈkeɪtər tuː/",
+      "meaning": "(특정 취향·필요를) 충족시키다, 맞추다",
+      "example": "This restaurant really caters to people with dietary restrictions — they have so many options.",
+      "example_kr": "이 식당은 식이 제한이 있는 사람들에게 정말 잘 맞춰줘 — 선택지가 엄청 많아."
+    },
+    {
+      "word": "hefty",
+      "phonetic": "/ˈhɛfti/",
+      "meaning": "(가격·양이) 상당한, 꽤 큰",
+      "example": "They charge a hefty fee for splitting a dish, which I think is a bit much.",
+      "example_kr": "요리 하나를 나눠 먹는 데 꽤 비싼 비용을 받는데, 좀 심한 것 같아."
+    },
+    {
+      "word": "scant",
+      "phonetic": "/skænt/",
+      "meaning": "(양이) 부족한, 거의 없는",
+      "example": "The soup had scant seasoning — it tasted like warm water with vegetables.",
+      "example_kr": "수프에 간이 거의 없었어 — 채소 넣은 따뜻한 물 같은 맛이었어."
+    },
+    {
+      "word": "doting",
+      "phonetic": "/ˈdoʊtɪŋ/",
+      "meaning": "(사람·음식에) 매우 애정을 쏟는, 과하게 챙기는",
+      "example": "Our server was almost too doting — she checked on us every two minutes.",
+      "example_kr": "우리 서버가 너무 과하게 챙겨줬어 — 2분마다 와서 확인하더라고."
+    }
+  ]
+}
