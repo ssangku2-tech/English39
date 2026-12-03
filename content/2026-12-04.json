@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Is this your first time in…?",
+      "meaning": "'~에 처음 오셨어요?'라는 뜻으로, 현지인이 여행자나 처음 보는 사람에게 가볍게 말을 트는 표현",
+      "example": "Is this your first time in New York? You've gotta try the pizza here.",
+      "example_kr": "뉴욕은 처음이세요? 여기 피자 꼭 드셔봐야 해요."
+    },
+    {
+      "pattern": "You can't go wrong with…",
+      "meaning": "'~을 선택하면 절대 실패 없어'라는 뜻의 강한 추천 표현",
+      "example": "You can't go wrong with the hotel breakfast — it's included and totally worth it.",
+      "example_kr": "호텔 조식은 무조건 먹어요 — 포함돼 있고 진짜 그만한 가치가 있어요."
+    },
+    {
+      "pattern": "How long is the wait?",
+      "meaning": "'얼마나 기다려야 해요?'라는 뜻으로, 식당·공항·카운터 등에서 자연스럽게 쓰는 표현",
+      "example": "Excuse me, how long is the wait for a table? We're kind of in a hurry.",
+      "example_kr": "죄송한데요, 테이블 대기가 얼마나 걸려요? 저희가 좀 급해서요."
+    },
+    {
+      "pattern": "주어 + have/has + difficulty + ~ing + , even though + 주어 + 동사",
+      "meaning": "'비록 ~임에도 불구하고 …하는 데 어려움을 겪고 있다'는 뜻으로, 예상과 다른 어려움을 대조해서 표현할 때 쓰는 패턴",
+      "example": "She has difficulty navigating the subway system, even though she's been living here for a month.",
+      "example_kr": "그녀는 한 달째 여기 살고 있음에도 불구하고 지하철 노선을 파악하는 데 어려움을 겪고 있어요."
+    },
+    {
+      "pattern": "주어 + will/won't + 동사원형 + unless + 주어 + 동사원형 + first",
+      "meaning": "'먼저 ~하지 않으면 …할/하지 않을 것이다'라는 뜻으로, 조건의 선행 순서를 강조하는 패턴",
+      "example": "The front desk won't release your luggage unless you show your room key first.",
+      "example_kr": "프런트 데스크에서는 먼저 룸 키를 보여주지 않으면 짐을 내주지 않을 거예요."
+    }
+  ],
+  "words": [
+    {
+      "word": "stomp around",
+      "phonetic": "/stɒmp əˈraʊnd/",
+      "meaning": "쿵쿵거리며 돌아다니다, 발을 세게 구르며 걷다",
+      "example": "He was stomping around the terminal looking for the right gate.",
+      "example_kr": "그는 올바른 탑승구를 찾아 터미널을 쿵쿵거리며 돌아다녔다."
+    },
+    {
+      "word": "flushed",
+      "phonetic": "/flʌʃt/",
+      "meaning": "(얼굴이) 상기된, 발그레한; 흥분하거나 당황한",
+      "example": "She arrived at the check-in counter flushed and out of breath.",
+      "example_kr": "그녀는 얼굴이 상기된 채 숨을 헐떡이며 체크인 카운터에 도착했다."
+    },
+    {
+      "word": "head out",
+      "phonetic": "/hɛd aʊt/",
+      "meaning": "(어딘가로) 출발하다, 나서다",
+      "example": "We should head out early if we want to beat the morning traffic to the airport.",
+      "example_kr": "공항 가는 아침 교통체증을 피하려면 일찍 출발해야 해요."
+    },
+    {
+      "word": "rickshaw",
+      "phonetic": "/ˈrɪkʃɔː/",
+      "meaning": "인력거; (동남아 등지의) 소형 삼륜 택시",
+      "example": "We hopped in a rickshaw to explore the narrow streets of the old town.",
+      "example_kr": "우리는 구시가지의 좁은 골목을 구경하려고 인력거를 탔다."
+    },
+    {
+      "word": "harrowing",
+      "phonetic": "/ˈhærəʊɪŋ/",
+      "meaning": "(경험이) 고통스러운, 몸서리치는, 소름 끼치는",
+      "example": "Missing my connecting flight was a harrowing experience I never want to repeat.",
+      "example_kr": "환승편을 놓친 건 다시는 겪고 싶지 않은 고통스러운 경험이었어요."
+    }
+  ]
+}
