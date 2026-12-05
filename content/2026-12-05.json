@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "That's not my call.",
+      "meaning": "그건 내가 결정할 일이 아니야. / 내 권한 밖이야.",
+      "example": "A: Can we extend the deadline by a week? B: That's not my call — you'd have to check with the project lead.",
+      "example_kr": "A: 마감을 일주일 연장할 수 있을까요? B: 그건 제가 결정할 일이 아니에요 — 프로젝트 리더에게 확인해 보셔야 해요."
+    },
+    {
+      "pattern": "I'll own that.",
+      "meaning": "그건 내 책임이야. / 내가 인정할게.",
+      "example": "The report had the wrong figures — I'll own that. I should have double-checked before sending it out.",
+      "example_kr": "보고서에 수치가 잘못됐어요 — 제 책임입니다. 보내기 전에 다시 확인했어야 했는데요."
+    },
+    {
+      "pattern": "Can you put that in writing?",
+      "meaning": "그거 문서로 남겨줄 수 있어요? / 서면으로 확인해 줄 수 있나요?",
+      "example": "A: We'll waive the fee this time. B: Great — can you put that in writing so I have a record?",
+      "example_kr": "A: 이번엔 수수료를 면제해 드릴게요. B: 좋아요 — 기록을 남겨 두게 그걸 문서로 써 주실 수 있나요?"
+    },
+    {
+      "pattern": "주어 + have/has + been + 과거분사 + on the grounds that + 주어 + 동사",
+      "meaning": "~라는 이유로 ~되었다 / 근거를 명시할 때 쓰는 격식체 패턴",
+      "example": "His request was denied on the grounds that the budget had already been finalized.",
+      "example_kr": "예산이 이미 확정되었다는 이유로 그의 요청이 거절되었습니다."
+    },
+    {
+      "pattern": "주어 + be동사 + tasked with + ~ing",
+      "meaning": "~하는 임무를 맡고 있다 / 업무나 역할 배정을 설명할 때 쓰는 패턴",
+      "example": "She's tasked with coordinating all the vendor communications before the product launch.",
+      "example_kr": "그녀는 제품 출시 전에 모든 공급업체 커뮤니케이션을 조율하는 임무를 맡고 있습니다."
+    }
+  ],
+  "words": [
+    {
+      "word": "synopsis",
+      "phonetic": "/sɪˈnɒpsɪs/",
+      "meaning": "요약, 개요",
+      "example": "Please send me a brief synopsis of the proposal before the meeting tomorrow.",
+      "example_kr": "내일 회의 전에 제안서 간략한 요약본을 보내 주세요."
+    },
+    {
+      "word": "leeway",
+      "phonetic": "/ˈliːweɪ/",
+      "meaning": "여유, 융통성, 재량의 폭",
+      "example": "The client gave us a little leeway on the deadline, so we have until next Wednesday.",
+      "example_kr": "고객이 마감에 약간의 여유를 줬습니다. 다음 주 수요일까지 시간이 있어요."
+    },
+    {
+      "word": "actionable",
+      "phonetic": "/ˈækʃənəbl/",
+      "meaning": "즉시 실행 가능한, 조치를 취할 수 있는",
+      "example": "The manager asked the team to turn their findings into actionable steps before Friday.",
+      "example_kr": "매니저는 팀에게 금요일 전까지 조사 결과를 실행 가능한 단계로 바꿔달라고 요청했습니다."
+    },
+    {
+      "word": "escalate",
+      "phonetic": "/ˈeskəleɪt/",
+      "meaning": "(문제를 상위에) 보고하다, 확대되다",
+      "example": "If the client keeps complaining, we may need to escalate this to senior management.",
+      "example_kr": "고객이 계속 불만을 제기하면 이 문제를 상위 경영진에 보고해야 할 수도 있습니다."
+    },
+    {
+      "word": "pull off",
+      "phonetic": "/pʊl ɒf/",
+      "meaning": "해내다, 성공적으로 완수하다",
+      "example": "I wasn't sure we could pull off the presentation in two days, but the team really delivered.",
+      "example_kr": "이틀 안에 프레젠테이션을 해낼 수 있을지 몰랐는데, 팀이 정말 잘 해냈습니다."
+    }
+  ]
+}
