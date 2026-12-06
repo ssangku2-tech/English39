@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "You in?",
+      "meaning": "같이 할 거야? / 낄 거야? (가볍게 참여 여부를 묻는 표현)",
+      "example": "We're all heading to the night market after dinner. You in?",
+      "example_kr": "우리 저녁 먹고 야시장 갈 건데. 너도 올 거야?"
+    },
+    {
+      "pattern": "I'll catch you on the way back.",
+      "meaning": "돌아오는 길에 들를게 / 나중에 보자 (약속을 가볍게 잡는 표현)",
+      "example": "I won't be long — I'll catch you on the way back, okay?",
+      "example_kr": "오래 안 걸려 — 돌아오는 길에 들를게, 알았지?"
+    },
+    {
+      "pattern": "We're long overdue for this.",
+      "meaning": "우리 이거 진작에 했어야 했는데 (오랫동안 미뤄온 것에 대한 아쉬움)",
+      "example": "We're long overdue for this. I feel like we haven't hung out properly in months.",
+      "example_kr": "우리 진작에 이랬어야 했는데. 몇 달째 제대로 못 만난 것 같아."
+    },
+    {
+      "pattern": "How soon can + 주어 + 동사원형?",
+      "meaning": "얼마나 빨리 ~할 수 있어? (일정이나 가능 시점을 묻는 패턴)",
+      "example": "How soon can you get here? We're almost ready to eat.",
+      "example_kr": "얼마나 빨리 여기 올 수 있어? 우리 거의 먹을 준비 됐거든."
+    },
+    {
+      "pattern": "주어 + couldn't have + 과거분사 + without + 명사/~ing",
+      "meaning": "~없이는 ~하지 못했을 것이다 (감사나 의존을 강조하는 패턴)",
+      "example": "I couldn't have pulled this whole thing off without you showing up last minute.",
+      "example_kr": "네가 막판에 나타나지 않았다면 이 모든 걸 해낼 수 없었을 거야."
+    }
+  ],
+  "words": [
+    {
+      "word": "spontaneity",
+      "phonetic": "/ˌspɒntəˈneɪɪti/",
+      "meaning": "즉흥성, 자발성",
+      "example": "What I love most about hanging out with her is the spontaneity — you never know what you'll end up doing.",
+      "example_kr": "그녀와 어울리는 것에서 가장 좋은 점은 즉흥성이야 — 뭘 하게 될지 절대 모르거든."
+    },
+    {
+      "word": "inkle",
+      "phonetic": "/ˈɪŋkəl/",
+      "meaning": "낌새, 예감 (informal: inkling)",
+      "example": "I had no inkling he was planning a surprise party for me.",
+      "example_kr": "그가 나를 위해 깜짝 파티를 계획하고 있다는 걸 전혀 몰랐어."
+    },
+    {
+      "word": "overextend",
+      "phonetic": "/ˌoʊvərɪkˈstɛnd/",
+      "meaning": "너무 무리하다, 한계 이상으로 뻗다",
+      "example": "Don't overextend yourself trying to please everyone this weekend.",
+      "example_kr": "이번 주말에 모두를 기쁘게 하려고 너무 무리하지 마."
+    },
+    {
+      "word": "unbothered",
+      "phonetic": "/ʌnˈbɒðərd/",
+      "meaning": "신경 쓰지 않는, 개의치 않는",
+      "example": "She seemed totally unbothered when he canceled their plans last minute.",
+      "example_kr": "그가 마지막 순간에 약속을 취소했을 때 그녀는 전혀 신경 쓰지 않는 것처럼 보였어."
+    },
+    {
+      "word": "tardy",
+      "phonetic": "/ˈtɑːrdi/",
+      "meaning": "늦은, 지각한",
+      "example": "He was a little tardy to the gathering but brought snacks to make up for it.",
+      "example_kr": "그는 모임에 조금 늦었지만 보상으로 간식을 가져왔어."
+    }
+  ]
+}
