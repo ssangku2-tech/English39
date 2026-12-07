@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Heads up, I might drop off for a sec.",
+      "meaning": "잠깐 연결이 끊길 수 있다고 미리 알릴 때 쓰는 구어 표현. 'drop off'는 통화·영상에서 신호가 끊기는 것을 뜻함.",
+      "example": "Heads up, I might drop off for a sec — the signal here is terrible.",
+      "example_kr": "잠깐 끊길 수 있어 — 여기 신호가 너무 안 좋거든."
+    },
+    {
+      "pattern": "Just leave me a voice memo.",
+      "meaning": "문자 대신 음성 메시지를 남겨달라고 편하게 부탁할 때 쓰는 표현.",
+      "example": "If I don't pick up, just leave me a voice memo and I'll get back to you.",
+      "example_kr": "내가 안 받으면 그냥 음성 메모 남겨줘, 나중에 연락할게."
+    },
+    {
+      "pattern": "Can you resend that? It didn't come through.",
+      "meaning": "메시지나 파일이 제대로 전달되지 않았을 때 다시 보내달라고 요청하는 표현.",
+      "example": "Can you resend that? It didn't come through — I only got half the file.",
+      "example_kr": "다시 보내줄 수 있어? 제대로 안 왔어 — 파일이 반만 왔거든."
+    },
+    {
+      "pattern": "주어 + have/has + been + trying to + 동사원형 + , but + 주어 + keep(s) + getting + 과거분사",
+      "meaning": "계속 시도하지만 반복적으로 방해받거나 실패하는 상황을 나타내는 패턴.",
+      "example": "I've been trying to join the call, but I keep getting disconnected every time.",
+      "example_kr": "계속 통화에 참여하려고 하는데 매번 연결이 끊겨버려."
+    },
+    {
+      "pattern": "주어 + wonder(s) if + 주어 + could + 동사원형 + instead of + ~ing",
+      "meaning": "기존 방식 대신 다른 방법을 조심스럽게 제안하거나 요청할 때 쓰는 완곡한 패턴.",
+      "example": "I wonder if we could just do a quick voice call instead of typing everything out.",
+      "example_kr": "다 타이핑하는 대신 그냥 짧게 음성 통화로 할 수 있을까 싶어서요."
+    }
+  ],
+  "words": [
+    {
+      "word": "glitchy",
+      "phonetic": "/ˈɡlɪtʃi/",
+      "meaning": "오작동하는, 버그가 많은",
+      "example": "The app has been really glitchy today — my messages keep disappearing.",
+      "example_kr": "오늘 앱이 계속 오작동해 — 메시지가 자꾸 사라져."
+    },
+    {
+      "word": "defer",
+      "phonetic": "/dɪˈfɜːr/",
+      "meaning": "미루다, 연기하다",
+      "example": "Let's defer this discussion until everyone can join the call.",
+      "example_kr": "모두가 통화에 참여할 수 있을 때까지 이 논의를 미루자."
+    },
+    {
+      "word": "candid",
+      "phonetic": "/ˈkændɪd/",
+      "meaning": "솔직한, 꾸밈없는",
+      "example": "I'll be candid with you — the timeline you sent doesn't look realistic.",
+      "example_kr": "솔직하게 말할게 — 네가 보낸 일정은 현실적으로 보이지 않아."
+    },
+    {
+      "word": "reiterate",
+      "phonetic": "/riˈɪtəreɪt/",
+      "meaning": "반복해서 말하다, 재강조하다",
+      "example": "Just to reiterate, please confirm receipt of this message by end of day.",
+      "example_kr": "다시 한번 말씀드리자면, 오늘 중으로 이 메시지 수신 확인 부탁드립니다."
+    },
+    {
+      "word": "intermittent",
+      "phonetic": "/ˌɪntərˈmɪtənt/",
+      "meaning": "간헐적인, 불규칙하게 발생하는",
+      "example": "We've been having intermittent Wi-Fi issues, which is why I keep dropping out.",
+      "example_kr": "와이파이가 간헐적으로 문제가 생겨서 계속 끊기고 있어."
+    }
+  ]
+}
