@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Just ring it up.",
+      "meaning": "그냥 계산해 주세요 / 그냥 결제해 드릴게요. 계산대에서 쓰는 자연스러운 구어 표현.",
+      "example": "A: Do you need a bag? B: No thanks, just ring it up and I'll be on my way.",
+      "example_kr": "A: 봉투 필요하세요? B: 아니요 괜찮아요, 그냥 계산만 해주시면 바로 갈게요."
+    },
+    {
+      "pattern": "Can I get store credit for that?",
+      "meaning": "환불 대신 매장 크레딧(적립금)으로 받을 수 있나요? 환불·교환 상황에서 쓰는 실용 표현.",
+      "example": "I don't have the receipt, but can I at least get store credit for that?",
+      "example_kr": "영수증은 없는데, 최소한 매장 크레딧으로라도 받을 수 있을까요?"
+    },
+    {
+      "pattern": "That's the final price?",
+      "meaning": "이게 최종 가격인가요? 흥정하거나 추가 할인 가능성을 떠볼 때 쓰는 표현.",
+      "example": "A: It comes out to eighty dollars. B: That's the final price? No discounts or anything?",
+      "example_kr": "A: 80달러 나왔습니다. B: 그게 최종 가격이에요? 할인 같은 건 없나요?"
+    },
+    {
+      "pattern": "주어 + have/has + been + 과거분사 + , but + 주어 + be동사 + still + waiting + to + 동사원형",
+      "meaning": "~가 된 상태이지만 아직 ~하기를 기다리고 있다. 현재완료 수동태와 현재진행 상태를 함께 써서 미완료 상황을 나타낼 때 사용.",
+      "example": "My return has been approved, but I'm still waiting to receive the refund in my account.",
+      "example_kr": "반품은 승인됐는데, 아직 계좌에 환불금이 들어오길 기다리고 있어요."
+    },
+    {
+      "pattern": "주어 + would rather + 동사원형 + something + different + than + end up + with + 명사",
+      "meaning": "~로 끝나느니 차라리 다른 걸 ~하겠다. 쇼핑·선택 상황에서 차선책을 고를 때 쓰는 비교 선호 패턴.",
+      "example": "I'd rather pick something different than end up with a color I don't even like.",
+      "example_kr": "결국 마음에 들지도 않는 색상으로 끝나느니 차라리 다른 걸 고르겠어요."
+    }
+  ],
+  "words": [
+    {
+      "word": "claimable",
+      "phonetic": "/ˈkleɪməbl/",
+      "meaning": "청구 가능한, 환급받을 수 있는",
+      "example": "Keep all your receipts — those expenses are claimable under the warranty.",
+      "example_kr": "영수증을 모두 보관하세요. 그 비용들은 보증 조항에 따라 청구 가능합니다."
+    },
+    {
+      "word": "bulk out",
+      "phonetic": "/bʌlk aʊt/",
+      "meaning": "대량 구매로 채우다, 양을 늘리다",
+      "example": "We bulk out our pantry supplies every couple of months to save money.",
+      "example_kr": "우리는 돈을 아끼기 위해 몇 달마다 한 번씩 식료품을 대량으로 채워 놓아요."
+    },
+    {
+      "word": "overrider",
+      "phonetic": "/ˌoʊvərˈraɪdər/",
+      "meaning": "우선권, 추가 커미션 (판매 조건을 초과 달성 시 받는 보너스)",
+      "example": "The store manager approved an overrider discount since we were buying in bulk.",
+      "example_kr": "우리가 대량 구매를 하기 때문에 매장 매니저가 추가 할인을 승인해 주었어요."
+    },
+    {
+      "word": "piecemeal",
+      "phonetic": "/ˈpiːsmiːl/",
+      "meaning": "조금씩, 단계적으로 (한꺼번에 하지 않고)",
+      "example": "Don't pay for the furniture piecemeal — ask if they offer a bundle deal.",
+      "example_kr": "가구 값을 조금씩 나눠 내지 말고, 패키지 할인이 있는지 물어보세요."
+    },
+    {
+      "word": "deduct",
+      "phonetic": "/dɪˈdʌkt/",
+      "meaning": "공제하다, 빼다",
+      "example": "They'll deduct the coupon amount automatically at checkout.",
+      "example_kr": "계산 시 쿠폰 금액이 자동으로 공제됩니다."
+    }
+  ]
+}
