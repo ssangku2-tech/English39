@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "I'm just gonna ride it out.",
+      "meaning": "(불편하거나 힘든 상황을) 그냥 버텨서 넘기려고 한다는 뜻의 구어체 표현",
+      "example": "A: You still feeling sick? B: Yeah, but I'm just gonna ride it out. I don't wanna go to the doctor for every little thing.",
+      "example_kr": "A: 아직도 아파? B: 응, 근데 그냥 버텨볼게. 사소한 거로 매번 병원 가기도 그렇잖아."
+    },
+    {
+      "pattern": "My body's just not cooperating today.",
+      "meaning": "몸이 말을 안 듣는다, 컨디션이 영 좋지 않다는 뜻의 자연스러운 구어 표현",
+      "example": "I really wanted to work out this morning, but my body's just not cooperating today. I could barely get out of bed.",
+      "example_kr": "오늘 아침에 운동하고 싶었는데, 몸이 도저히 말을 안 듣더라고. 침대에서 일어나기도 힘들었어."
+    },
+    {
+      "pattern": "I'm not gonna overdo it.",
+      "meaning": "무리하지 않겠다, 과하게 하지 않겠다는 뜻의 일상적 표현",
+      "example": "I'm heading back to the gym after two weeks off, but I'm not gonna overdo it. Just a light session today.",
+      "example_kr": "2주 쉬고 오늘 다시 헬스장 가는데, 무리하진 않을 거야. 오늘은 가볍게만 할 거야."
+    },
+    {
+      "pattern": "주어 + have/has + been + feeling + off + for + 기간",
+      "meaning": "(몸이나 기분이) 얼마 동안 계속 뭔가 이상하다, 찜찜하다는 상태를 나타내는 패턴",
+      "example": "I've been feeling off for about three days now. I'm thinking I should probably see a doctor.",
+      "example_kr": "한 사흘 정도 계속 몸이 좀 이상한 것 같아. 병원에 가봐야 할 것 같기도 하고."
+    },
+    {
+      "pattern": "The harder + 주어 + 동사원형, the more + 주어 + need(s) + to + 동사원형",
+      "meaning": "~하면 할수록, ~할 필요가 더 커진다는 비례 관계를 나타내는 비교 패턴",
+      "example": "The harder you push yourself at the gym, the more you need to focus on recovery and sleep.",
+      "example_kr": "헬스장에서 더 강하게 운동할수록, 회복과 수면에 더 신경 써야 해."
+    }
+  ],
+  "words": [
+    {
+      "word": "setback",
+      "phonetic": "/ˈsɛtbæk/",
+      "meaning": "(회복·진행 중의) 차질, 뒷걸음질",
+      "example": "He was making great progress with physical therapy, but a small setback put him back a few weeks.",
+      "example_kr": "물리치료 경과가 좋았는데, 작은 차질이 생겨서 몇 주 뒤로 밀려버렸어."
+    },
+    {
+      "word": "pinpoint",
+      "phonetic": "/ˈpɪnpɔɪnt/",
+      "meaning": "(통증·원인을) 정확히 짚어내다, 콕 집어 말하다",
+      "example": "The doctor couldn't pinpoint exactly what was causing the chest discomfort without running more tests.",
+      "example_kr": "의사가 추가 검사 없이는 흉부 불편감의 정확한 원인을 짚어내지 못했어."
+    },
+    {
+      "word": "brisk walk",
+      "phonetic": "/brɪsk wɔːk/",
+      "meaning": "빠른 걸음으로 걷기, 활기차게 걷기",
+      "example": "Even on rest days, she goes for a brisk walk around the neighborhood to keep her circulation going.",
+      "example_kr": "쉬는 날에도 그녀는 혈액순환을 위해 동네를 빠르게 걷곤 해."
+    },
+    {
+      "word": "nag",
+      "phonetic": "/næɡ/",
+      "meaning": "(통증·불편감이) 계속 은근히 거슬리다; 잔소리하다",
+      "example": "There's been a nagging pain in my lower back for weeks, but I keep putting off seeing a specialist.",
+      "example_kr": "몇 주째 허리 아랫부분이 계속 은근히 아픈데, 전문의 보는 걸 계속 미루고 있어."
+    },
+    {
+      "word": "wean off",
+      "phonetic": "/wiːn ɔːf/",
+      "meaning": "(약·습관 등을) 서서히 끊다, 점차적으로 줄여나가다",
+      "example": "The doctor told him to wean off the painkillers gradually rather than stopping all at once.",
+      "example_kr": "의사가 진통제를 한꺼번에 끊지 말고 서서히 줄여나가라고 했어."
+    }
+  ]
+}
