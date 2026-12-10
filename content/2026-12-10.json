@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "The whole place needs a makeover.",
+      "meaning": "집 전체를 다시 손봐야 한다는 뜻으로, 대대적인 개선이 필요할 때 쓰는 표현",
+      "example": "Have you seen their living room? The whole place needs a makeover.",
+      "example_kr": "거기 거실 봤어? 집 전체를 완전히 다시 손봐야 해."
+    },
+    {
+      "pattern": "We're gonna have to call someone in.",
+      "meaning": "전문가를 불러야 할 것 같다는 뜻으로, 혼자 해결하기 어려운 문제가 생겼을 때 쓰는 표현",
+      "example": "This pipe isn't something I can fix myself — we're gonna have to call someone in.",
+      "example_kr": "이 파이프는 내가 직접 고칠 수 있는 게 아니야 — 누군가를 불러야 할 것 같아."
+    },
+    {
+      "pattern": "It's been sitting like that forever.",
+      "meaning": "어떤 것이 오랫동안 방치된 상태로 있었다는 뜻의 구어체 표현",
+      "example": "That broken drawer? It's been sitting like that forever. We really need to fix it.",
+      "example_kr": "저 망가진 서랍? 완전 오래됐어. 진짜 고쳐야 하는데."
+    },
+    {
+      "pattern": "주어 + have/has + 목적어 + redone + by + 시간/기한",
+      "meaning": "특정 시한까지 무언가를 다시 작업해 두다, 리모델링·수리 등의 완료를 나타내는 패턴",
+      "example": "We have the entire kitchen redone by next month — it looks completely different now.",
+      "example_kr": "우리는 다음 달까지 주방 전체를 다시 꾸며 놨어 — 지금은 완전히 달라 보여."
+    },
+    {
+      "pattern": "주어 + be동사 + worth + 동사ing + before + 주어 + 동사",
+      "meaning": "무언가를 하기 전에 먼저 ~해볼 가치가 있다는 뜻으로, 신중한 판단을 권유할 때 쓰는 패턴",
+      "example": "It's worth getting a second opinion before you sign the lease.",
+      "example_kr": "임대차 계약서에 서명하기 전에 다른 사람의 의견도 한번 들어볼 가치가 있어."
+    }
+  ],
+  "words": [
+    {
+      "word": "scuff mark",
+      "phonetic": "/ˈskʌf mɑːrk/",
+      "meaning": "긁힌 자국, 흠집",
+      "example": "There are scuff marks all over the hardwood floor from moving furniture.",
+      "example_kr": "가구를 옮기다가 원목 바닥에 흠집이 여기저기 생겼어."
+    },
+    {
+      "word": "turnover",
+      "phonetic": "/ˈtɜːrnoʊvər/",
+      "meaning": "(임차인 등의) 교체율, 이직률; 매출액",
+      "example": "This apartment building has a high tenant turnover because of the strict rules.",
+      "example_kr": "이 아파트는 규정이 엄격해서 세입자 교체율이 높아."
+    },
+    {
+      "word": "patchy",
+      "phonetic": "/ˈpætʃi/",
+      "meaning": "군데군데 얼룩진, 고르지 않은, 들쑥날쑥한",
+      "example": "The paint job looks patchy in a few spots — you can clearly see where they rushed it.",
+      "example_kr": "몇 군데 페인트칠이 고르지 않아 — 어디서 급하게 했는지 티가 나."
+    },
+    {
+      "word": "clamp down",
+      "phonetic": "/klæmp daʊn/",
+      "meaning": "엄격히 단속하다, 강하게 조이다",
+      "example": "The landlord clamped down on unauthorized renovations after one tenant damaged the pipes.",
+      "example_kr": "한 세입자가 배관을 망가뜨린 후 집주인은 무단 수리를 엄격히 단속했어."
+    },
+    {
+      "word": "grout",
+      "phonetic": "/ɡraʊt/",
+      "meaning": "줄눈 (타일 사이를 메우는 재료), 줄눈을 메우다",
+      "example": "The grout between the bathroom tiles is turning black and needs to be replaced.",
+      "example_kr": "욕실 타일 사이 줄눈이 검게 변해서 교체해야 해."
+    }
+  ]
+}
