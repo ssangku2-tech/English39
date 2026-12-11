@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Can you hold my spot?",
+      "meaning": "자리 맡아줄 수 있어? / 대기 순서 유지해줄 수 있어? — 줄이나 예약 순서를 잠깐 지켜달라고 부탁할 때 쓰는 표현",
+      "example": "Hey, can you hold my spot? I need to run to the bathroom real quick.",
+      "example_kr": "야, 자리 좀 잡아줄 수 있어? 화장실 금방 다녀올게."
+    },
+    {
+      "pattern": "We're all squared away.",
+      "meaning": "다 정리됐어요 / 다 해결됐습니다 — 처리해야 할 것들이 깔끔하게 마무리됐을 때 쓰는 표현",
+      "example": "The paperwork's done and the deposit's in — we're all squared away.",
+      "example_kr": "서류도 다 됐고 보증금도 들어갔어요. 다 해결됐습니다."
+    },
+    {
+      "pattern": "What's the turnaround time on that?",
+      "meaning": "그거 처리되는 데 얼마나 걸려요? — 신청·수리·제작 등의 처리 소요 시간을 물어볼 때 쓰는 표현",
+      "example": "I need the document by Friday — what's the turnaround time on that?",
+      "example_kr": "금요일까지 서류가 필요한데요, 처리되는 데 얼마나 걸리나요?"
+    },
+    {
+      "pattern": "주어 + have/has + been + 과거분사 + on the condition that + 주어 + 동사",
+      "meaning": "~가 …한다는 조건 하에 (승인·허가·진행)되어 왔다 — 조건부 승인이나 허가 상황을 표현할 때 씀",
+      "example": "The lease has been renewed on the condition that you don't sublet the unit.",
+      "example_kr": "세입자가 전대를 하지 않는다는 조건 하에 임대 계약이 갱신되었습니다."
+    },
+    {
+      "pattern": "주어 + be동사 + exempt from + 명사/~ing",
+      "meaning": "~가 …에서 면제된다 — 수수료·규정·의무 등의 면제 여부를 말할 때 쓰는 실용 행정 패턴",
+      "example": "You're exempt from paying the processing fee if you submit before the deadline.",
+      "example_kr": "마감일 전에 제출하시면 처리 수수료가 면제됩니다."
+    }
+  ],
+  "words": [
+    {
+      "word": "gratuity",
+      "phonetic": "/ɡrəˈtjuːɪti/",
+      "meaning": "팁, 봉사료 (공식적 표현)",
+      "example": "A 15% gratuity is automatically added to all group reservations of eight or more.",
+      "example_kr": "8인 이상 단체 예약에는 15%의 봉사료가 자동으로 추가됩니다."
+    },
+    {
+      "word": "discretionary",
+      "phonetic": "/dɪˈskreʃəneri/",
+      "meaning": "재량의, 임의로 결정할 수 있는",
+      "example": "The manager has discretionary authority to waive the cancellation fee in special cases.",
+      "example_kr": "매니저는 특별한 경우 취소 수수료를 면제할 수 있는 재량 권한이 있다."
+    },
+    {
+      "word": "deferment",
+      "phonetic": "/dɪˈfɜːrmənt/",
+      "meaning": "연기, 유예 (납부·의무 등의 공식적 미룸)",
+      "example": "She applied for a loan deferment while she was between jobs.",
+      "example_kr": "그녀는 직장을 옮기는 동안 대출 상환 유예를 신청했다."
+    },
+    {
+      "word": "notch up",
+      "phonetic": "/nɒtʃ ʌp/",
+      "meaning": "(점수·성과 등을) 올리다, 기록하다",
+      "example": "The sales team managed to notch up a record number of contracts this quarter.",
+      "example_kr": "영업팀은 이번 분기에 기록적인 계약 건수를 달성했다."
+    },
+    {
+      "word": "clawback",
+      "phonetic": "/ˈklɔːbæk/",
+      "meaning": "(지급된 돈·혜택의) 환수, 회수",
+      "example": "The contract included a clawback clause if targets weren't met within six months.",
+      "example_kr": "계약서에는 6개월 내 목표를 달성하지 못할 경우 환수 조항이 포함되어 있었다."
+    }
+  ]
+}
