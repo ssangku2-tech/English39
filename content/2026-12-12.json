@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "You really went there.",
+      "meaning": "진짜 그 말을 하다니 / 거기까지 가다니 (상대가 꽤 직접적이거나 민감한 말을 했을 때 쓰는 표현)",
+      "example": "A: Honestly, I think she's just jealous of you. B: Wow, you really went there, didn't you?",
+      "example_kr": "A: 솔직히 걔 그냥 너 질투하는 것 같아. B: 와, 진짜 그 말까지 하네, 그지?"
+    },
+    {
+      "pattern": "He's a lot to handle.",
+      "meaning": "그 사람 상대하기 버겁다 / 다루기 힘든 사람이다",
+      "example": "I love him, but honestly, he's a lot to handle when he's stressed.",
+      "example_kr": "그 사람 좋아하긴 하는데, 솔직히 스트레스받을 때는 상대하기 너무 버거워."
+    },
+    {
+      "pattern": "I don't know where we stand.",
+      "meaning": "우리 사이가 어떤지 모르겠다 / 현재 관계나 상황이 어떤지 불분명하다",
+      "example": "We haven't talked since the argument. I honestly don't know where we stand right now.",
+      "example_kr": "싸우고 나서 얘기를 못 했어. 솔직히 지금 우리 사이가 어떤지 모르겠어."
+    },
+    {
+      "pattern": "주어 + can't help but + feel + that + 주어 + 동사",
+      "meaning": "~라는 느낌을 떨칠 수가 없다 / 자꾸 ~한 감정이 든다",
+      "example": "I can't help but feel that she's been avoiding me lately.",
+      "example_kr": "요즘 걔가 나를 피하는 것 같은 느낌을 떨칠 수가 없어."
+    },
+    {
+      "pattern": "주어 + be동사 + too + 형용사 + for + 주어's + own good",
+      "meaning": "~에게 지나치게 ~해서 오히려 해가 된다 / 너무 ~한 나머지 본인한테 독이 된다",
+      "example": "She's too kind for her own good — people keep taking advantage of her.",
+      "example_kr": "걔는 너무 착해서 탈이야 — 사람들이 계속 이용해 먹거든."
+    }
+  ],
+  "words": [
+    {
+      "word": "prickly",
+      "phonetic": "/ˈprɪkli/",
+      "meaning": "(성격이) 까다로운, 예민해서 다루기 힘든",
+      "example": "He gets prickly whenever someone questions his decisions.",
+      "example_kr": "자기 결정에 의문을 제기하면 그는 바로 예민하게 굴어."
+    },
+    {
+      "word": "self-deprecating",
+      "phonetic": "/ˌself ˈdeprəkeɪtɪŋ/",
+      "meaning": "자기 비하적인, 스스로를 낮추는 (유머 등에서)",
+      "example": "Her self-deprecating humor made everyone in the room relax instantly.",
+      "example_kr": "그녀의 자기 비하적 유머 덕분에 그 자리에 있던 모두가 금세 편해졌어."
+    },
+    {
+      "word": "fester",
+      "phonetic": "/ˈfestər/",
+      "meaning": "(감정·문제가) 곪다, 점점 악화되다",
+      "example": "Don't let that resentment fester — talk it out before it gets worse.",
+      "example_kr": "그 억울한 감정 곪게 두지 마 — 더 나빠지기 전에 털어놔."
+    },
+    {
+      "word": "demystify",
+      "phonetic": "/diːˈmɪstɪfaɪ/",
+      "meaning": "(어렵거나 복잡한 것을) 쉽게 풀어 설명하다, 신비감을 걷어내다",
+      "example": "The book really helped demystify the whole process of therapy for me.",
+      "example_kr": "그 책 덕분에 치료 과정 전체가 훨씬 쉽게 이해됐어."
+    },
+    {
+      "word": "grating",
+      "phonetic": "/ˈɡreɪtɪŋ/",
+      "meaning": "(성격·말투·소리 등이) 신경에 거슬리는, 짜증나는",
+      "example": "His constant interrupting is so grating — I can barely sit through a meeting with him.",
+      "example_kr": "그 사람이 계속 말 끊는 거 너무 거슬려 — 같이 회의 앉아 있기도 힘들어."
+    }
+  ]
+}
