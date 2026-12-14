@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Is this my stop?",
+      "meaning": "여기서 내리면 되나요? / 제가 내릴 곳이 여기 맞나요? (버스·지하철 등에서 자연스럽게 쓰는 표현)",
+      "example": "Excuse me, is this my stop for the city center?",
+      "example_kr": "실례합니다, 도심 가려면 여기서 내리면 되나요?"
+    },
+    {
+      "pattern": "Can I get a wake-up call?",
+      "meaning": "모닝콜 부탁드릴 수 있나요? (호텔 프런트에서 흔히 쓰는 표현)",
+      "example": "Hi, can I get a wake-up call at six thirty tomorrow morning?",
+      "example_kr": "안녕하세요, 내일 아침 6시 30분에 모닝콜 부탁드릴 수 있나요?"
+    },
+    {
+      "pattern": "You can't go wrong with…",
+      "meaning": "…을 선택하면 실패 없어요 / …이 무난해요 (추천할 때 쓰는 구어 표현)",
+      "example": "You can't go wrong with the shuttle bus — it's cheap and runs every twenty minutes.",
+      "example_kr": "셔틀버스 타면 절대 실패 없어요 — 싸고 20분마다 와요."
+    },
+    {
+      "pattern": "주어 + have/has + had + 목적어 + 과거분사 + since + 주어 + 동사(과거)",
+      "meaning": "(주어)가 …한 이후로 ~을 …되게 해 두었다 (어떤 조치가 과거부터 현재까지 유지됨을 나타냄)",
+      "example": "I've had my luggage stored here since I checked out this morning.",
+      "example_kr": "오늘 아침 체크아웃한 이후로 여기에 짐을 맡겨 두고 있어요."
+    },
+    {
+      "pattern": "주어 + be동사 + not available + until + 시간/날짜",
+      "meaning": "(주어)는 …까지는 이용할 수 없다 / …이후부터 가능하다 (예약·서비스 가능 시점을 말할 때)",
+      "example": "The room isn't available until three in the afternoon, so you're welcome to leave your bags with us.",
+      "example_kr": "객실은 오후 3시 이후부터 이용 가능하시니, 짐은 저희에게 맡기고 가셔도 됩니다."
+    }
+  ],
+  "words": [
+    {
+      "word": "embark on",
+      "phonetic": "/ɪmˈbɑːrk ɒn/",
+      "meaning": "(여행·계획 등을) 시작하다, 착수하다",
+      "example": "We're about to embark on a two-week road trip across the country.",
+      "example_kr": "우리는 전국을 가로지르는 2주짜리 자동차 여행을 시작하려는 참이에요."
+    },
+    {
+      "word": "rickety",
+      "phonetic": "/ˈrɪkɪti/",
+      "meaning": "(가구·건물 등이) 흔들거리는, 금방이라도 무너질 것 같은",
+      "example": "Watch your step — that staircase looks pretty rickety.",
+      "example_kr": "조심해서 올라가세요 — 그 계단이 꽤 흔들거려 보여요."
+    },
+    {
+      "word": "overbook",
+      "phonetic": "/ˌoʊvərˈbʊk/",
+      "meaning": "(항공편·호텔 등을) 초과 예약하다",
+      "example": "The airline overbooked the flight, so several passengers had to wait for the next one.",
+      "example_kr": "항공사가 그 비행편을 초과 예약하는 바람에 승객 여럿이 다음 비행편을 기다려야 했어요."
+    },
+    {
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnəreri/",
+      "meaning": "여행 일정표, 여정 계획",
+      "example": "She printed out the entire itinerary so everyone knew exactly where to be each day.",
+      "example_kr": "그녀는 전체 여행 일정표를 출력해서 모두가 매일 어디에 있어야 할지 정확히 알 수 있게 했어요."
+    },
+    {
+      "word": "dehydrated",
+      "phonetic": "/ˌdiːˈhaɪdreɪtɪd/",
+      "meaning": "탈수된, 수분이 부족한",
+      "example": "Long flights always leave me feeling dehydrated, so I bring an empty water bottle to fill up after security.",
+      "example_kr": "장거리 비행을 하면 항상 탈수된 느낌이라, 보안 검색대 통과 후 채울 빈 물병을 가지고 다녀요."
+    }
+  ]
+}
