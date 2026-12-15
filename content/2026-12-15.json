@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "I'll take the lead on that.",
+      "meaning": "제가 그 일을 맡겠습니다 — 주도적으로 나서겠다는 뜻으로 회의나 팀 상황에서 자주 쓰임",
+      "example": "A: Who's going to handle the client presentation? B: I'll take the lead on that. I've worked with them before.",
+      "example_kr": "A: 고객 발표는 누가 맡을 건가요? B: 제가 그 일을 맡겠습니다. 전에 그쪽이랑 일해본 적 있거든요."
+    },
+    {
+      "pattern": "Can we push that to Friday?",
+      "meaning": "그거 금요일로 미뤄도 될까요? — 일정을 뒤로 조정하자고 부드럽게 제안할 때",
+      "example": "I'm slammed today. Can we push that to Friday? I'll have everything ready by then.",
+      "example_kr": "오늘 너무 바빠서요. 금요일로 미뤄도 될까요? 그때까지는 다 준비해 놓을게요."
+    },
+    {
+      "pattern": "Just to follow up,",
+      "meaning": "(이전 내용에) 이어서 확인차 말씀드리자면 — 이메일이나 대화에서 후속 조치를 언급할 때 쓰는 도입 표현",
+      "example": "Just to follow up, did you get a chance to review the proposal I sent over?",
+      "example_kr": "확인차 여쭤보는 건데요, 제가 보내드린 제안서 검토해 보실 기회가 있었나요?"
+    },
+    {
+      "pattern": "주어 + be동사 + in a position to + 동사원형",
+      "meaning": "~할 입장/상황에 있다 — 어떤 행동을 할 수 있는 여건이나 권한이 있음을 나타냄",
+      "example": "Once the budget is approved, we'll be in a position to move forward with the hiring.",
+      "example_kr": "예산이 승인되면, 채용을 진행할 수 있는 상황이 됩니다."
+    },
+    {
+      "pattern": "주어 + go ahead and + 동사원형 + so that + 주어 + can + 동사원형",
+      "meaning": "~가 ~할 수 있도록 먼저 ~해두다/진행하다 — 다음 단계를 위해 선제적으로 행동함을 나타내는 패턴",
+      "example": "I'll go ahead and book the conference room so that the team can start the meeting on time.",
+      "example_kr": "팀이 제시간에 회의를 시작할 수 있도록 제가 먼저 회의실을 예약해 놓겠습니다."
+    }
+  ],
+  "words": [
+    {
+      "word": "reallocate",
+      "phonetic": "/ˌriːˈæləkeɪt/",
+      "meaning": "(자원·예산 등을) 재배분하다",
+      "example": "We had to reallocate the budget after the project scope changed.",
+      "example_kr": "프로젝트 범위가 바뀐 후 예산을 재배분해야 했습니다."
+    },
+    {
+      "word": "sticking point",
+      "phonetic": "/ˈstɪkɪŋ pɔɪnt/",
+      "meaning": "(협상·논의에서) 걸림돌, 쟁점",
+      "example": "The main sticking point in the negotiation was the delivery timeline.",
+      "example_kr": "협상에서 가장 큰 걸림돌은 납기 일정이었습니다."
+    },
+    {
+      "word": "pull rank",
+      "phonetic": "/pʊl ræŋk/",
+      "meaning": "직위를 내세우다, 권한을 이용해 밀어붙이다",
+      "example": "He doesn't like to pull rank, but the decision had to be made quickly.",
+      "example_kr": "그는 직위를 내세우는 걸 좋아하지 않지만, 결정을 빨리 내려야 했습니다."
+    },
+    {
+      "word": "conclusive",
+      "phonetic": "/kənˈkluːsɪv/",
+      "meaning": "결정적인, 확실한",
+      "example": "The data isn't conclusive yet, so let's hold off on making any announcements.",
+      "example_kr": "데이터가 아직 결정적이지 않으니, 발표는 잠시 보류합시다."
+    },
+    {
+      "word": "hand off",
+      "phonetic": "/hænd ɒf/",
+      "meaning": "(업무·책임을) 넘겨주다, 인계하다",
+      "example": "I'll hand off the account to Sarah while I'm on leave.",
+      "example_kr": "제가 휴가 중에는 Sarah에게 거래처를 인계할 겁니다."
+    }
+  ]
+}
