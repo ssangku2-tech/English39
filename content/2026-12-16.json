@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "You had me cracking up.",
+      "meaning": "너 때문에 너무 웃겼어. 상대방이 한 말이나 행동이 정말 웃겼을 때 쓰는 구어체 표현.",
+      "example": "You had me cracking up with that story about your dog. I couldn't breathe!",
+      "example_kr": "네 강아지 얘기 때문에 너무 웃겼어. 숨도 못 쉬겠더라!"
+    },
+    {
+      "pattern": "I totally blanked.",
+      "meaning": "머릿속이 하얘졌어 / 완전히 잊어버렸어. 갑자기 아무것도 생각이 안 날 때 쓰는 표현.",
+      "example": "She asked me his name and I totally blanked. It was so embarrassing.",
+      "example_kr": "걔가 그 사람 이름 물어봤는데 머릿속이 하얘졌어. 진짜 창피했다."
+    },
+    {
+      "pattern": "We're long overdue for a hangout.",
+      "meaning": "우리 오랫동안 못 만났어 / 만나야 할 때가 한참 지났어. 오랫동안 보지 못한 친구에게 쓰는 표현.",
+      "example": "Dude, we're long overdue for a hangout. It's been like six months!",
+      "example_kr": "야, 우리 너무 오랫동안 못 봤잖아. 벌써 6개월이나 됐어!"
+    },
+    {
+      "pattern": "주어 + have/has + no sooner + 과거분사 + than + 주어 + 동사(과거)",
+      "meaning": "~하자마자 곧바로 …했다. 한 일이 끝나기 무섭게 다음 일이 일어났음을 강조하는 패턴.",
+      "example": "I have no sooner sat down than my phone started ringing again.",
+      "example_kr": "앉자마자 바로 전화가 또 울리기 시작했어."
+    },
+    {
+      "pattern": "주어 + be동사 + dying to + 동사원형, but + 주어 + can't seem to + 동사원형",
+      "meaning": "~하고 싶어 죽겠는데 도무지 …을 못 하겠다. 강한 욕구와 현실적인 어려움을 동시에 표현하는 패턴.",
+      "example": "I'm dying to bring it up, but I can't seem to find the right moment.",
+      "example_kr": "말 꺼내고 싶어 죽겠는데 도무지 타이밍을 못 찾겠어."
+    }
+  ],
+  "words": [
+    {
+      "word": "flit",
+      "phonetic": "/flɪt/",
+      "meaning": "(이곳저곳을) 훌쩍 돌아다니다, 날아다니다",
+      "example": "She flits from one social event to another every weekend.",
+      "example_kr": "그녀는 주말마다 이런저런 모임을 훌쩍훌쩍 돌아다녀."
+    },
+    {
+      "word": "sheepish",
+      "phonetic": "/ˈʃiːpɪʃ/",
+      "meaning": "머쓱한, 겸연쩍은",
+      "example": "He gave a sheepish grin when she caught him eating the last slice of cake.",
+      "example_kr": "그녀가 케이크 마지막 조각을 먹는 걸 들키자 그는 머쓱한 웃음을 지었어."
+    },
+    {
+      "word": "recount",
+      "phonetic": "/rɪˈkaʊnt/",
+      "meaning": "(경험·이야기를) 자세히 들려주다",
+      "example": "He recounted every detail of their road trip like it happened yesterday.",
+      "example_kr": "그는 마치 어제 일처럼 로드트립의 모든 세부 사항을 자세히 들려줬어."
+    },
+    {
+      "word": "bygone",
+      "phonetic": "/ˈbaɪɡɒn/",
+      "meaning": "지나간, 과거의",
+      "example": "They spent the whole evening reminiscing about bygone summers at the lake.",
+      "example_kr": "그들은 저녁 내내 호수에서 보냈던 지나간 여름들을 추억했어."
+    },
+    {
+      "word": "bail out",
+      "phonetic": "/beɪl aʊt/",
+      "meaning": "(어려운 상황에서) 구해주다, 도움을 주다",
+      "example": "My sister bailed me out when I forgot my wallet at the restaurant.",
+      "example_kr": "식당에서 지갑을 두고 왔을 때 언니가 날 구해줬어."
+    }
+  ]
+}
