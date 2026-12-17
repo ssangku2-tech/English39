@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Can I try this on first?",
+      "meaning": "입어봐도 될까요? / 착용해봐도 될까요? — 쇼핑할 때 옷이나 신발 등을 직접 착용해보고 싶을 때 자연스럽게 쓰는 표현",
+      "example": "Can I try this on first? I want to make sure it fits before I buy it.",
+      "example_kr": "사기 전에 맞는지 확인하고 싶어서요, 먼저 입어봐도 될까요?"
+    },
+    {
+      "pattern": "Is that the best you can do?",
+      "meaning": "그게 최선인가요? — 가격 협상이나 조건을 더 좋게 해달라고 부드럽게 요청할 때 쓰는 표현",
+      "example": "Is that the best you can do? I've seen it cheaper at the other store down the street.",
+      "example_kr": "그게 최선인가요? 길 아래 다른 가게에서 더 싸게 봤거든요."
+    },
+    {
+      "pattern": "Just put it on my card.",
+      "meaning": "카드로 결제할게요 — 결제 방식을 간단하게 말할 때 쓰는 구어체 표현",
+      "example": "Don't worry about splitting it — just put it all on my card.",
+      "example_kr": "나눠 낼 필요 없어요 — 그냥 제 카드로 다 결제해 주세요."
+    },
+    {
+      "pattern": "주어 + be동사 + supposed to + 동사원형, yet + 주어 + have/has + ended up + ~ing",
+      "meaning": "~하기로 되어 있었는데, 결국 ~하게 됐다 — 원래 계획과 실제 결과가 달라졌을 때 쓰는 패턴",
+      "example": "I was supposed to exchange it for a smaller size, yet I've ended up keeping the original one anyway.",
+      "example_kr": "더 작은 사이즈로 교환하기로 했는데, 결국 원래 걸 그냥 갖게 됐어요."
+    },
+    {
+      "pattern": "주어 + have/has + no sooner + 과거분사 + than + 주어 + 동사(과거) — 와 형태 겹침 주의 → 대체: 주어 + be동사 + about to + 동사원형 + only for + 목적어 + to + 동사원형",
+      "meaning": "막 ~하려던 참이었는데 갑자기 ~가 발생했다 — 예상치 못한 상황 전환을 강조할 때 쓰는 패턴",
+      "example": "I was about to pay at the register, only for the system to go down completely.",
+      "example_kr": "막 계산대에서 결제하려던 참이었는데, 갑자기 시스템이 완전히 다운돼버렸어요."
+    }
+  ],
+  "words": [
+    {
+      "word": "reimbursable",
+      "phonetic": "/ˌriːɪmˈbɜːrsəbl/",
+      "meaning": "환급 가능한, 상환받을 수 있는",
+      "example": "Keep your receipt — most work-related purchases are reimbursable.",
+      "example_kr": "영수증을 보관하세요 — 업무 관련 구매는 대부분 환급받을 수 있어요."
+    },
+    {
+      "word": "scrimp",
+      "phonetic": "/skrɪmp/",
+      "meaning": "아끼다, 절약하다",
+      "example": "She scrimp ed on everything else just to afford that one designer bag.",
+      "example_kr": "그 디자이너 백 하나를 사기 위해 다른 모든 것을 아꼈어요."
+    },
+    {
+      "word": "offhand",
+      "phonetic": "/ˌɔːfˈhænd/",
+      "meaning": "즉석의, 준비 없이 하는; 무뚝뚝한",
+      "example": "Offhand, I'd say that coat is worth every penny.",
+      "example_kr": "즉석에서 말하자면, 그 코트는 충분히 그 돈 값을 한다고 봐요."
+    },
+    {
+      "word": "deduct",
+      "phonetic": "/dɪˈdʌkt/",
+      "meaning": "공제하다, 빼다",
+      "example": "They forgot to deduct the discount before charging my card.",
+      "example_kr": "카드를 청구하기 전에 할인을 빼는 걸 잊어버렸어요."
+    },
+    {
+      "word": "tally",
+      "phonetic": "/ˈtæli/",
+      "meaning": "합계, 집계; 합계를 내다",
+      "example": "Can you tally up everything I've picked out so far?",
+      "example_kr": "지금까지 제가 고른 것들 합계를 내주실 수 있나요?"
+    }
+  ]
+}
