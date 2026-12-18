@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Shake it off.",
+      "meaning": "털어버려, 신경 쓰지 마 — 부정적인 감정이나 불편함을 떨쳐내라고 가볍게 격려할 때 쓰는 표현",
+      "example": "A: I've been stressed about work all week. B: Hey, it's the weekend now. Shake it off and enjoy yourself.",
+      "example_kr": "A: 일주일 내내 일 때문에 스트레스받았어. B: 야, 이제 주말이잖아. 털어버리고 즐겨."
+    },
+    {
+      "pattern": "I'm not at my best.",
+      "meaning": "컨디션이 좋지 않다, 최상의 상태가 아니다 — 몸이나 기분이 평소보다 처질 때 자연스럽게 쓰는 표현",
+      "example": "Sorry if I seem off today — I'm not at my best. I think I need a good night's sleep.",
+      "example_kr": "오늘 이상해 보이면 미안해 — 컨디션이 별로야. 푹 자야 할 것 같아."
+    },
+    {
+      "pattern": "Better safe than sorry.",
+      "meaning": "나중에 후회하는 것보다 미리 조심하는 게 낫다 — 예방 조치를 취할 때 흔히 쓰는 말",
+      "example": "I know it's probably nothing, but I'm gonna see the doctor anyway. Better safe than sorry.",
+      "example_kr": "별거 아닐 수도 있는데, 그래도 병원에 가볼 거야. 나중에 후회하는 것보다 낫잖아."
+    },
+    {
+      "pattern": "주어 + seem(s) + 형용사 + , even though + 주어 + 동사",
+      "meaning": "~처럼 보이지만, 실제로는 ~하다 — 겉보기와 실제 상태 사이의 차이를 나타낼 때 쓰는 패턴",
+      "example": "She seems fine, even though she's been dealing with back pain for weeks.",
+      "example_kr": "그녀는 괜찮아 보이지만, 사실 몇 주째 허리 통증을 겪고 있어."
+    },
+    {
+      "pattern": "주어 + have/has + been + 과거분사 + enough + to + 동사원형 + , but + 주어 + still need(s) + to + 동사원형",
+      "meaning": "~할 만큼 충분히 ~됐지만, 여전히 ~해야 한다 — 회복이나 진전이 있지만 아직 더 필요한 상황을 표현할 때 쓰는 패턴",
+      "example": "He's been healed enough to walk short distances, but he still needs to do physical therapy twice a week.",
+      "example_kr": "그는 짧은 거리를 걸을 만큼 충분히 회복됐지만, 아직 일주일에 두 번 물리치료를 받아야 해."
+    }
+  ],
+  "words": [
+    {
+      "word": "fatigue",
+      "phonetic": "/fəˈtiːɡ/",
+      "meaning": "피로, 극심한 피곤함",
+      "example": "After the marathon, he experienced severe fatigue and could barely move.",
+      "example_kr": "마라톤 후 그는 극심한 피로를 느껴 거의 움직일 수 없었다."
+    },
+    {
+      "word": "muster",
+      "phonetic": "/ˈmʌstər/",
+      "meaning": "(힘·용기 등을) 그러모으다, 결집하다",
+      "example": "Even though she felt exhausted, she mustered the energy to finish the last set.",
+      "example_kr": "그녀는 지쳐 있었지만 마지막 세트를 마칠 에너지를 그러모았다."
+    },
+    {
+      "word": "resilience",
+      "phonetic": "/rɪˈzɪliəns/",
+      "meaning": "회복력, 탄력성",
+      "example": "Regular exercise is known to build both physical strength and emotional resilience.",
+      "example_kr": "규칙적인 운동은 신체적 힘과 정서적 회복력 모두를 키우는 것으로 알려져 있다."
+    },
+    {
+      "word": "overexert",
+      "phonetic": "/ˌoʊvərɪɡˈzɜːrt/",
+      "meaning": "무리하다, 과도하게 힘을 쓰다",
+      "example": "Be careful not to overexert yourself in the first week back at the gym.",
+      "example_kr": "헬스장에 복귀한 첫 주에는 무리하지 않도록 조심해."
+    },
+    {
+      "word": "taut",
+      "phonetic": "/tɔːt/",
+      "meaning": "(근육·피부 등이) 팽팽한, 긴장된",
+      "example": "My calves feel really taut after the long run — I should stretch more.",
+      "example_kr": "오래 달리고 나니 종아리가 너무 팽팽해 — 스트레칭을 더 해야겠어."
+    }
+  ]
+}
