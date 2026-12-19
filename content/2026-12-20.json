@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "It's way overdue.",
+      "meaning": "진작에 했어야 했는데 (너무 오래 미뤄온 일에 대해 쓰는 표현)",
+      "example": "A: We finally got the pipes checked. B: Good. It's way overdue — they've been making that noise for months.",
+      "example_kr": "A: 드디어 배관 점검을 받았어. B: 잘됐다. 진작에 했어야 했어 — 몇 달째 그 소리가 났잖아."
+    },
+    {
+      "pattern": "I'll have someone come out and take a look.",
+      "meaning": "전문가를 불러 확인해보겠다 (수리·점검이 필요한 상황에서 쓰는 표현)",
+      "example": "The ceiling's starting to stain again. I'll have someone come out and take a look before it gets worse.",
+      "example_kr": "천장에 또 얼룩이 생기기 시작했어. 더 심해지기 전에 사람을 불러서 한번 봐야겠어."
+    },
+    {
+      "pattern": "We're stuck in a bit of a rut.",
+      "meaning": "매너리즘에 빠져 있다, 늘 똑같은 패턴에 갇혀 있다",
+      "example": "We've been doing the same meal prep every week. I think we're stuck in a bit of a rut.",
+      "example_kr": "매주 똑같은 식사 준비만 하고 있어. 우리 좀 매너리즘에 빠진 것 같아."
+    },
+    {
+      "pattern": "주어 + have/has + been + putting off + ~ing + for + 기간",
+      "meaning": "~을 (기간) 동안 미뤄왔다 (해야 하는데 계속 ertelemek하는 상황)",
+      "example": "I've been putting off repainting the living room for over a year now — I really need to just do it.",
+      "example_kr": "거실 도색을 1년 넘게 미뤄왔어 — 이제 진짜 해야 해."
+    },
+    {
+      "pattern": "The best way to + 동사원형 + is to + 동사원형",
+      "meaning": "~하는 가장 좋은 방법은 ~하는 것이다 (조언·해결책 제시 시 쓰는 패턴)",
+      "example": "The best way to keep the bathroom mold-free is to ventilate it properly after every shower.",
+      "example_kr": "욕실에 곰팡이가 생기지 않게 하는 가장 좋은 방법은 샤워 후마다 환기를 제대로 시키는 거야."
+    }
+  ],
+  "words": [
+    {
+      "word": "sag",
+      "phonetic": "/sæɡ/",
+      "meaning": "(가운데가) 처지다, 축 늘어지다",
+      "example": "The shelf has started to sag under the weight of all those books.",
+      "example_kr": "책들 무게 때문에 선반이 처지기 시작했어."
+    },
+    {
+      "word": "brackish",
+      "phonetic": "/ˈbrækɪʃ/",
+      "meaning": "(물이) 약간 짠, 소금기가 있는",
+      "example": "The water from the old tap tastes brackish — it might be time to replace the pipes.",
+      "example_kr": "오래된 수도꼭지에서 나오는 물이 약간 짠맛이 나 — 배관을 교체할 때가 된 것 같아."
+    },
+    {
+      "word": "knob",
+      "phonetic": "/nɒb/",
+      "meaning": "(문·서랍 등의) 손잡이",
+      "example": "The knob on the bedroom door is loose — it keeps coming off in my hand.",
+      "example_kr": "침실 문 손잡이가 헐거워 — 손에 쥐면 자꾸 빠져."
+    },
+    {
+      "word": "scorch",
+      "phonetic": "/skɔːrtʃ/",
+      "meaning": "(표면을) 그을리다, 태우다",
+      "example": "Be careful — the iron scorched the fabric last time because it was too hot.",
+      "example_kr": "조심해 — 지난번에 다리미가 너무 뜨거워서 천이 그을렸잖아."
+    },
+    {
+      "word": "tamp down",
+      "phonetic": "/tæmp daʊn/",
+      "meaning": "꾹꾹 눌러 다지다, (감정·소음 등을) 억제하다",
+      "example": "Make sure to tamp down the soil around the new fence posts so they stay firm.",
+      "example_kr": "새 울타리 기둥 주변 흙을 단단히 다져서 흔들리지 않게 해."
+    }
+  ]
+}
