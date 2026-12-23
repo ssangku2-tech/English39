@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Is there any way to bump this up?",
+      "meaning": "이걸 앞당기거나 업그레이드할 방법이 있을까요? — 항공권 좌석, 예약 날짜, 우선순위 등을 올리거나 당겨달라고 요청할 때 쓰는 구어적 표현",
+      "example": "Is there any way to bump this up to an earlier flight? I'd really appreciate it.",
+      "example_kr": "더 이른 항공편으로 바꿀 방법이 있을까요? 정말 감사하겠습니다."
+    },
+    {
+      "pattern": "I'll take whatever you've got.",
+      "meaning": "있는 거 뭐든 주세요 — 선택지가 마땅치 않을 때 남은 것 중 최선을 받아들이겠다는 뜻의 구어 표현",
+      "example": "No window seats? That's fine — I'll take whatever you've got.",
+      "example_kr": "창가 자리가 없어요? 괜찮아요, 있는 거 뭐든 줘요."
+    },
+    {
+      "pattern": "We got a little turned around.",
+      "meaning": "길을 좀 잃었어요 / 헤맸어요 — 길을 잃거나 방향 감각을 잃었을 때 쓰는 자연스러운 표현",
+      "example": "Sorry we're late — we got a little turned around near the station.",
+      "example_kr": "늦어서 죄송해요, 역 근처에서 좀 헤맸어요."
+    },
+    {
+      "pattern": "주어 + be동사 + all set + for + 명사/to + 동사원형",
+      "meaning": "~할 준비가 다 됐다 — 체크인, 탑승, 출발 등 모든 준비가 완료됐음을 나타내는 패턴",
+      "example": "We're all set for boarding — just waiting for the gate to open.",
+      "example_kr": "탑승 준비는 다 됐어요, 그냥 게이트 열리기만 기다리고 있어요."
+    },
+    {
+      "pattern": "주어 + couldn't have + 과거분사 + at a better time",
+      "meaning": "이보다 더 좋은 타이밍에 ~할 수 없었을 것이다 — 타이밍이 완벽했음을 강조하거나 반대로 최악의 타이밍이었음을 반어적으로 쓸 수 있는 패턴",
+      "example": "You couldn't have shown up at a better time — we just got stranded at the wrong terminal.",
+      "example_kr": "이보다 더 좋은 타이밍에 나타날 수 없었을 거야, 우리 방금 잘못된 터미널에 발이 묶였거든."
+    }
+  ],
+  "words": [
+    {
+      "word": "relinquish",
+      "phonetic": "/rɪˈlɪŋkwɪʃ/",
+      "meaning": "(자리·권리 등을) 포기하다, 양도하다",
+      "example": "He agreed to relinquish his seat in exchange for a voucher and an upgrade.",
+      "example_kr": "그는 바우처와 업그레이드를 받는 대신 자기 좌석을 포기하기로 했어요."
+    },
+    {
+      "word": "scramble",
+      "phonetic": "/ˈskræmbəl/",
+      "meaning": "허둥지둥 움직이다; 서둘러 ~하다 (동사)",
+      "example": "We had to scramble to find the right platform before the train left.",
+      "example_kr": "기차가 떠나기 전에 맞는 플랫폼을 찾으려고 허둥지둥해야 했어요."
+    },
+    {
+      "word": "compact",
+      "phonetic": "/ˈkɑːmpækt/",
+      "meaning": "(공간·물건이) 아담한, 소형의; 간결한 (형용사)",
+      "example": "The room was compact but had everything we needed for a short stay.",
+      "example_kr": "방은 아담했지만 짧은 숙박에 필요한 건 다 갖추고 있었어요."
+    },
+    {
+      "word": "desolate",
+      "phonetic": "/ˈdɛsələt/",
+      "meaning": "황량한, 인적이 드문 (형용사)",
+      "example": "The road to the viewpoint was beautiful but completely desolate — we didn't see another car for an hour.",
+      "example_kr": "전망대로 가는 길은 아름다웠지만 완전히 황량해서 한 시간 동안 차 한 대도 못 봤어요."
+    },
+    {
+      "word": "moor",
+      "phonetic": "/mʊər/",
+      "meaning": "(배를) 정박시키다; 묶어 두다 (동사)",
+      "example": "We moored the boat at the small dock and walked up to the village.",
+      "example_kr": "우리는 작은 선착장에 배를 정박시키고 마을까지 걸어 올라갔어요."
+    }
+  ]
+}
