@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Let's cut to the chase.",
+      "meaning": "핵심만 바로 이야기하자, 서론 없이 본론으로 가자",
+      "example": "We've only got ten minutes, so let's cut to the chase — do we have the budget approved or not?",
+      "example_kr": "시간이 10분밖에 없으니 핵심만 얘기합시다 — 예산 승인이 난 건가요, 아닌가요?"
+    },
+    {
+      "pattern": "I'll take the blame for that.",
+      "meaning": "그건 제 잘못입니다, 제가 책임지겠습니다",
+      "example": "The report had the wrong figures — I'll take the blame for that. I should've double-checked before sending it out.",
+      "example_kr": "보고서에 수치가 잘못됐네요 — 그건 제 잘못입니다. 보내기 전에 다시 확인했어야 했는데요."
+    },
+    {
+      "pattern": "That's not on my end.",
+      "meaning": "그건 제 쪽 문제가 아닙니다 (오류·문제의 원인이 자기 쪽이 아님을 말할 때)",
+      "example": "The file isn't uploading, but that's not on my end — the server might be down.",
+      "example_kr": "파일이 업로드가 안 되는데, 제 쪽 문제는 아닙니다 — 서버가 다운된 것 같아요."
+    },
+    {
+      "pattern": "주어 + be동사 + keen to + 동사원형 + , but + 주어 + need(s) to + 동사원형 + first",
+      "meaning": "~하고 싶지만 먼저 ~해야 한다는 의미로, 의욕은 있으나 선행 조건이 있음을 표현할 때 씀",
+      "example": "She's keen to roll out the new policy, but she needs to get sign-off from legal first.",
+      "example_kr": "그녀는 새 정책을 시행하고 싶어 하지만, 먼저 법무팀의 승인을 받아야 합니다."
+    },
+    {
+      "pattern": "주어 + have/has + every reason to + 동사원형",
+      "meaning": "~할 충분한 이유가 있다, ~하는 것이 당연하다",
+      "example": "We have every reason to revisit this proposal — the market conditions have completely changed since Q1.",
+      "example_kr": "이 제안을 다시 검토할 충분한 이유가 있습니다 — 1분기 이후로 시장 상황이 완전히 바뀌었거든요."
+    }
+  ],
+  "words": [
+    {
+      "word": "cavil",
+      "phonetic": "/ˈkævəl/",
+      "meaning": "사소한 것에 트집 잡다, 불필요한 이의를 제기하다",
+      "example": "There's no time to cavil over minor wording — let's approve the draft and move on.",
+      "example_kr": "사소한 표현에 트집 잡을 시간이 없어요 — 초안을 승인하고 넘어갑시다."
+    },
+    {
+      "word": "defer to",
+      "phonetic": "/dɪˈfɜːr tuː/",
+      "meaning": "(더 경험 많은 사람의 의견에) 따르다, 존중하여 양보하다",
+      "example": "On technical matters, I usually defer to the engineering team since they know the system best.",
+      "example_kr": "기술적인 문제에서는 보통 엔지니어링 팀의 의견에 따릅니다 — 그 팀이 시스템을 가장 잘 아니까요."
+    },
+    {
+      "word": "elicit",
+      "phonetic": "/ɪˈlɪsɪt/",
+      "meaning": "(반응·정보를) 이끌어내다, 끌어내다",
+      "example": "The manager asked open-ended questions to elicit honest feedback from the team.",
+      "example_kr": "매니저는 팀원들의 솔직한 피드백을 이끌어내기 위해 개방형 질문을 했습니다."
+    },
+    {
+      "word": "friction",
+      "phonetic": "/ˈfrɪkʃən/",
+      "meaning": "마찰, 갈등; 업무·관계에서의 걸림돌",
+      "example": "There's been some friction between the sales and operations teams over the new workflow.",
+      "example_kr": "새 업무 흐름을 놓고 영업팀과 운영팀 사이에 약간의 마찰이 있었습니다."
+    },
+    {
+      "word": "stringent",
+      "phonetic": "/ˈstrɪndʒənt/",
+      "meaning": "엄격한, 까다로운 (규정·기준 등이)",
+      "example": "The new data privacy regulations are more stringent than anything we've dealt with before.",
+      "example_kr": "새 개인정보 보호 규정은 우리가 이전에 다뤄본 것 중 가장 엄격합니다."
+    }
+  ]
+}
