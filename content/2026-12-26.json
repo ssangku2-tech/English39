@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "I'm totally down for that.",
+      "meaning": "나 그거 완전 좋아 / 나 할게 (친구 제안에 흔쾌히 동의할 때 쓰는 구어체)",
+      "example": "A: Wanna grab some tacos and just hang at my place? B: I'm totally down for that. What time?",
+      "example_kr": "A: 타코 사서 우리 집에서 그냥 놀래? B: 나 완전 좋아. 몇 시에?"
+    },
+    {
+      "pattern": "We're long overdue for a catch-up.",
+      "meaning": "우리 오랫동안 못 만났다 / 이제 슬슬 만나야 할 때가 됐다",
+      "example": "Hey, it's been forever. We're long overdue for a catch-up — you free this weekend?",
+      "example_kr": "야, 진짜 오래됐다. 우리 이제 슬슬 만나야 하는데 — 이번 주말에 시간 돼?"
+    },
+    {
+      "pattern": "Can you do me a solid?",
+      "meaning": "나 부탁 하나만 들어줄 수 있어? (친한 사이에서 쓰는 캐주얼한 표현)",
+      "example": "Hey, can you do me a solid and cover for me tonight? I totally forgot I had plans.",
+      "example_kr": "야, 나 부탁 하나만 들어줄 수 있어? 오늘 밤 나 대신 좀 봐줘 — 약속 있는 걸 완전 까먹었어."
+    },
+    {
+      "pattern": "주어 + have/has + been + dying to + 동사원형 + , but + 주어 + keep(s) + ~ing",
+      "meaning": "~하고 싶어 죽겠는데 계속 ~하게 된다 (간절히 원하지만 반복적으로 방해받는 상황)",
+      "example": "I've been dying to try that new ramen place, but I keep ending up at the same old spots with everyone.",
+      "example_kr": "그 새로 생긴 라멘집 가보고 싶어 죽겠는데, 다들 만나면 맨날 그 익숙한 데로만 가게 돼."
+    },
+    {
+      "pattern": "The last thing + 주어 + want(s) + is to + 동사원형 + , but + 주어 + have/has + no choice but to + 동사원형",
+      "meaning": "~하고 싶은 건 마지막인데 어쩔 수 없이 ~해야 한다 (내키지 않지만 불가피한 상황 표현)",
+      "example": "The last thing I want is to cancel on you again, but I have no choice but to stay late at work tonight.",
+      "example_kr": "또 약속 취소하고 싶은 건 정말 아닌데, 오늘 밤 야근을 어쩔 수 없이 해야 할 것 같아."
+    }
+  ],
+  "words": [
+    {
+      "word": "gung-ho",
+      "phonetic": "/ˌɡʌŋˈhoʊ/",
+      "meaning": "열성적인, 의욕 넘치는",
+      "example": "She's super gung-ho about the trip — she already made a whole itinerary.",
+      "example_kr": "그녀는 여행에 완전 열성이야 — 벌써 일정표를 다 짜놨어."
+    },
+    {
+      "word": "flakey",
+      "phonetic": "/ˈfleɪki/",
+      "meaning": "(약속을) 잘 어기는, 믿기 어려운 사람",
+      "example": "Don't count on him too much — he's kind of flakey when it comes to making plans.",
+      "example_kr": "그 사람한테 너무 기대지 마 — 약속 잡을 때 좀 흐지부지하는 편이야."
+    },
+    {
+      "word": "clincher",
+      "phonetic": "/ˈklɪntʃər/",
+      "meaning": "결정적인 요소, 최후의 한 방",
+      "example": "The free dessert was the clincher — that's why we picked that restaurant.",
+      "example_kr": "무료 디저트가 결정적이었어 — 그래서 우리가 그 식당을 고른 거야."
+    },
+    {
+      "word": "spur-of-the-moment",
+      "phonetic": "/ˌspɜːr əv ðə ˈmoʊmənt/",
+      "meaning": "즉흥적인, 갑작스러운",
+      "example": "It was totally spur-of-the-moment — we just hopped in the car and drove to the beach.",
+      "example_kr": "완전 즉흥이었어 — 그냥 차 타고 바닷가로 달렸어."
+    },
+    {
+      "word": "liven up",
+      "phonetic": "/ˈlaɪvən ʌp/",
+      "meaning": "활기를 띠게 하다, 분위기를 띄우다",
+      "example": "We got some board games to liven up the gathering a bit.",
+      "example_kr": "모임 분위기 좀 띄우려고 보드게임 몇 개 가져왔어."
+    }
+  ]
+}
