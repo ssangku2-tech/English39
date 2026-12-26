@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Can you do a quick recap?",
+      "meaning": "지금까지 내용을 간단히 정리해 줄 수 있어? (대화·회의·채팅에서 요점 요약을 부탁할 때 쓰는 구어체 표현)",
+      "example": "A: Can you do a quick recap? I missed the first part of the call. B: Sure! We basically agreed to push the deadline to Friday.",
+      "example_kr": "A: 간단히 정리해 줄 수 있어? 통화 앞부분을 놓쳤어. B: 물론이지! 기본적으로 마감을 금요일로 미루기로 합의했어."
+    },
+    {
+      "pattern": "You still with me?",
+      "meaning": "아직 듣고 있어? / 이해하고 있어? (전화·영상통화·긴 설명 도중 상대방의 주의를 확인할 때 쓰는 구어체 표현)",
+      "example": "A: So the plan is to split the tasks evenly—you still with me? B: Yeah, totally. Keep going.",
+      "example_kr": "A: 그러니까 작업을 균등하게 나누자는 건데—아직 듣고 있어? B: 응, 완전히. 계속해."
+    },
+    {
+      "pattern": "Let's take this one step at a time.",
+      "meaning": "하나씩 차근차근 해결하자. (복잡하거나 압도적인 상황에서 속도를 늦추고 순서대로 처리하자고 제안할 때)",
+      "example": "A: There's so much to fix before the launch. I don't even know where to start. B: Hey, let's take this one step at a time. What's the most urgent thing?",
+      "example_kr": "A: 출시 전에 고쳐야 할 게 너무 많아. 어디서부터 시작해야 할지도 모르겠어. B: 야, 하나씩 차근차근 하자. 제일 급한 게 뭐야?"
+    },
+    {
+      "pattern": "주어 + have/has + no sooner + 과거분사 + than + 주어 + 동사(과거)",
+      "meaning": "~하자마자 곧바로 …했다 (두 사건이 거의 동시에 연달아 일어남을 강조하는 문어·구어 혼용 패턴)",
+      "example": "I had no sooner sent the email than I realized there was a typo in the subject line.",
+      "example_kr": "이메일을 보내자마자 제목에 오타가 있다는 걸 깨달았어."
+    },
+    {
+      "pattern": "주어 + be동사 + yet to + 동사원형, even though + 주어 + 동사",
+      "meaning": "비록 …이지만 아직 ~을 하지 못했다 / ~하지 않은 상태다 (기대나 상황과 달리 아직 완료되지 않은 일을 나타낼 때)",
+      "example": "She is yet to reply to my message, even though she was online ten minutes ago.",
+      "example_kr": "그녀는 10분 전에 온라인이었는데도 불구하고 아직 내 메시지에 답장을 하지 않았어."
+    }
+  ],
+  "words": [
+    {
+      "word": "debunk",
+      "phonetic": "/dɪˈbʌŋk/",
+      "meaning": "(잘못된 주장·믿음을) 폭로하다, 반박하다",
+      "example": "He sent a long thread debunking all the misinformation circulating in the group chat.",
+      "example_kr": "그는 단체 채팅방에 퍼지는 잘못된 정보를 모두 반박하는 긴 스레드를 보냈다."
+    },
+    {
+      "word": "jargon",
+      "phonetic": "/ˈdʒɑːrɡən/",
+      "meaning": "전문 용어, 업계 용어 (특정 집단만 이해하는 말)",
+      "example": "Can you explain that without all the technical jargon? I'm totally lost.",
+      "example_kr": "그 기술 용어 없이 설명해 줄 수 있어? 완전히 모르겠어."
+    },
+    {
+      "word": "skim through",
+      "phonetic": "/skɪm θruː/",
+      "meaning": "(문서·메시지 등을) 훑어보다, 대충 읽다",
+      "example": "I only had a minute, so I just skimmed through the brief before the call.",
+      "example_kr": "시간이 1분밖에 없어서 통화 전에 보고서를 그냥 훑어봤어."
+    },
+    {
+      "word": "irk",
+      "phonetic": "/ɜːrk/",
+      "meaning": "짜증나게 하다, 거슬리게 하다",
+      "example": "What really irks me is when people read a message and don't reply for days.",
+      "example_kr": "정말 짜증나는 건 사람들이 메시지를 읽고 며칠 동안 답장을 안 할 때야."
+    },
+    {
+      "word": "revert",
+      "phonetic": "/rɪˈvɜːrt/",
+      "meaning": "(원래 상태로) 되돌아가다; (업무 맥락에서) 회신하다·답변하다",
+      "example": "I'll revert to you with the updated figures by end of day.",
+      "example_kr": "오늘 업무 마감 전까지 업데이트된 수치로 회신해 드릴게요."
+    }
+  ]
+}
