@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "Can you throw in a free ~?",
+      "meaning": "무언가를 무료로 끼워달라고 부탁할 때 쓰는 구어체 표현. 쇼핑·협상 상황에서 자연스럽게 사용됨.",
+      "example": "Can you throw in a free tote bag with this purchase?",
+      "example_kr": "이거 살 때 에코백 하나 끼워줄 수 있어요?"
+    },
+    {
+      "pattern": "I'll just go with the ~.",
+      "meaning": "여러 선택지 중 특정 것으로 결정하겠다는 뜻. 쇼핑·주문·일상 결정 상황에서 흔히 씀.",
+      "example": "I'll just go with the smaller size — it fits better anyway.",
+      "example_kr": "그냥 작은 사이즈로 할게요 — 어차피 그게 더 잘 맞아요."
+    },
+    {
+      "pattern": "Is there any wiggle room on the price?",
+      "meaning": "가격을 조금 더 협상할 여지가 있는지 물어볼 때 쓰는 캐주얼한 표현.",
+      "example": "This is a bit over my budget — is there any wiggle room on the price?",
+      "example_kr": "예산이 조금 초과되는데, 가격 조정이 가능할까요?"
+    },
+    {
+      "pattern": "주어 + have/has + until + 시간/기한 + to + 동사원형",
+      "meaning": "특정 기한까지 무언가를 해야 한다는 의미. 반품 기간, 마감일 등 실용적 맥락에서 자주 사용됨.",
+      "example": "You have until the end of the month to return any unused items.",
+      "example_kr": "미사용 물건은 이달 말까지 반품하실 수 있습니다."
+    },
+    {
+      "pattern": "주어 + ended up + ~ing + only to + 동사원형",
+      "meaning": "어떤 행동을 했는데 결국 기대와 다른 (주로 실망스러운) 결과를 맞이했을 때 사용하는 패턴.",
+      "example": "She ended up paying full price only to find the same jacket on sale next week.",
+      "example_kr": "그녀는 정가를 다 주고 샀는데 바로 다음 주에 같은 재킷이 세일하는 걸 발견했다."
+    }
+  ],
+  "words": [
+    {
+      "word": "pristine",
+      "phonetic": "/ˈprɪstiːn/",
+      "meaning": "흠 없이 깨끗한, 완벽한 상태의",
+      "example": "Make sure the item is in pristine condition before you request a refund.",
+      "example_kr": "환불 요청 전에 물건이 완벽한 상태인지 확인하세요."
+    },
+    {
+      "word": "markdown",
+      "phonetic": "/ˈmɑːrkˌdaʊn/",
+      "meaning": "가격 인하, 할인",
+      "example": "The store put a markdown on all winter coats at the end of the season.",
+      "example_kr": "그 매장은 시즌 말에 모든 겨울 코트를 할인했다."
+    },
+    {
+      "word": "dwindle",
+      "phonetic": "/ˈdwɪndl/",
+      "meaning": "(수량·규모가) 점점 줄어들다",
+      "example": "Our stock is starting to dwindle, so we may run out before the weekend.",
+      "example_kr": "재고가 점점 줄어들고 있어서 주말 전에 다 떨어질 수도 있어요."
+    },
+    {
+      "word": "bulk out",
+      "phonetic": "/bʌlk aʊt/",
+      "meaning": "대량으로 구매하다; 양을 늘리다",
+      "example": "It's cheaper to bulk out your order if you're buying for the whole office.",
+      "example_kr": "사무실 전체를 위해 구매한다면 대량으로 주문하는 게 더 저렴해요."
+    },
+    {
+      "word": "conspicuous",
+      "phonetic": "/kənˈspɪkjuəs/",
+      "meaning": "눈에 잘 띄는, 두드러진",
+      "example": "The sale sign was so conspicuous that shoppers could spot it from across the street.",
+      "example_kr": "세일 표지판이 너무 눈에 띄어서 길 건너편에서도 보일 정도였다."
+    }
+  ]
+}
