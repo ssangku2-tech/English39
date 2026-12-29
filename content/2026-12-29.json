@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "I'm not gonna push it.",
+      "meaning": "무리하지 않을 거야. / 억지로 하지 않을 거야. (몸 상태나 상황을 고려해 한계를 넘지 않겠다는 뉘앙스)",
+      "example": "My knee's still a little sore, so I'm not gonna push it at the gym today.",
+      "example_kr": "무릎이 아직 좀 아프니까 오늘 헬스장에서는 무리하지 않을 거야."
+    },
+    {
+      "pattern": "It's been on and off.",
+      "meaning": "왔다 갔다 했어. / 좋아졌다 나빠졌다 했어. (증상이나 상황이 일정하지 않고 반복될 때)",
+      "example": "The headache's been on and off since Monday — I'm not sure what's going on.",
+      "example_kr": "월요일부터 두통이 왔다 갔다 하는데, 뭔지 모르겠어."
+    },
+    {
+      "pattern": "Listen to your body.",
+      "meaning": "몸이 하는 말을 들어. / 몸 상태에 귀 기울여. (무리하지 말고 신체 신호를 따르라는 조언)",
+      "example": "If you feel dizzy during the workout, just stop. Listen to your body.",
+      "example_kr": "운동 중에 어지러우면 그냥 멈춰. 몸이 하는 말을 들어야 해."
+    },
+    {
+      "pattern": "주어 + seem(s) to be + ~ing + , even though + 주어 + 동사",
+      "meaning": "~하고 있는 것 같아, 비록 …이지만. (겉으로 드러나는 상태와 실제 상황이 대조될 때)",
+      "example": "You seem to be getting better, even though you just started the medication yesterday.",
+      "example_kr": "어제 막 약을 시작했는데도 나아지고 있는 것 같아 보여."
+    },
+    {
+      "pattern": "The sooner + 주어 + 동사원형, the faster + 주어 + 동사원형",
+      "meaning": "~하면 할수록 더 빨리 …하다. (빠른 행동이 더 빠른 결과로 이어진다는 것을 강조)",
+      "example": "The sooner you see a doctor, the faster you'll recover.",
+      "example_kr": "빨리 의사를 만날수록 더 빨리 회복할 거야."
+    }
+  ],
+  "words": [
+    {
+      "word": "flare",
+      "phonetic": "/flɛr/",
+      "meaning": "(증상·통증이) 갑자기 악화되다; 발화하다",
+      "example": "My back pain flared up after I tried to lift those boxes.",
+      "example_kr": "그 상자들을 들려다가 허리 통증이 갑자기 심해졌어."
+    },
+    {
+      "word": "brace",
+      "phonetic": "/breɪs/",
+      "meaning": "(몸·관절을) 받쳐주는 보조기구; 버티다",
+      "example": "The doctor recommended wearing a brace on her wrist for two weeks.",
+      "example_kr": "의사는 2주 동안 손목 보조기를 착용하라고 권했어."
+    },
+    {
+      "word": "palpitation",
+      "phonetic": "/ˌpælpɪˈteɪʃən/",
+      "meaning": "(심장) 두근거림, 심계항진",
+      "example": "She went to the ER because she was having palpitations and felt short of breath.",
+      "example_kr": "그녀는 두근거림과 호흡 곤란이 느껴져서 응급실에 갔어."
+    },
+    {
+      "word": "convalescence",
+      "phonetic": "/ˌkɒnvəˈlɛsəns/",
+      "meaning": "(병·수술 후) 회복 기간",
+      "example": "He spent two weeks in convalescence after the surgery before returning to work.",
+      "example_kr": "그는 수술 후 2주간 회복 기간을 보내고 나서 직장에 복귀했어."
+    },
+    {
+      "word": "ward off",
+      "phonetic": "/wɔːrd ɒf/",
+      "meaning": "(질병·위험 등을) 막다, 예방하다",
+      "example": "Drinking plenty of water can help ward off headaches, especially after exercise.",
+      "example_kr": "물을 충분히 마시면, 특히 운동 후 두통을 예방하는 데 도움이 돼."
+    }
+  ]
+}
