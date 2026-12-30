@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "That's coming along nicely.",
+      "meaning": "(작업·진행 상황이) 꽤 잘 되어가고 있네요 — 진행 중인 일을 보고 긍정적으로 평가할 때 쓰는 표현",
+      "example": "A: How's the renovation going? B: That's coming along nicely — we just finished the flooring yesterday.",
+      "example_kr": "A: 리모델링은 어떻게 되어가고 있어요? B: 꽤 잘 되어가고 있어요 — 어제 바닥 작업을 막 끝냈거든요."
+    },
+    {
+      "pattern": "I'll have someone come out.",
+      "meaning": "(전문가·담당자를) 출장 보내겠습니다 — 수리나 점검을 위해 사람을 보내겠다고 할 때 쓰는 구어체 표현",
+      "example": "The pipe's been leaking for two days? I'll have someone come out first thing tomorrow morning.",
+      "example_kr": "파이프가 이틀째 새고 있다고요? 내일 아침 첫 번째로 사람을 보내드릴게요."
+    },
+    {
+      "pattern": "We're gonna gut the whole place.",
+      "meaning": "(집·공간을) 전부 뜯어고칠 거야 — 내부를 완전히 허물고 새로 시작하겠다는 의미의 구어체 표현",
+      "example": "The mold damage is way too bad. We're gonna gut the whole place and start fresh.",
+      "example_kr": "곰팡이 피해가 너무 심해. 전부 다 뜯어내고 새로 시작할 거야."
+    },
+    {
+      "pattern": "It's not worth + ~ing + until + 주어 + 동사",
+      "meaning": "~하기 전까지는 …할 가치가 없다 — 조건이 충족되기 전에 행동하는 것이 비효율적임을 나타내는 패턴",
+      "example": "It's not worth repainting the walls until we fix the water damage behind them.",
+      "example_kr": "벽 뒤의 수분 피해를 고치기 전까지는 벽에 페인트를 다시 칠할 가치가 없어."
+    },
+    {
+      "pattern": "What + 주어 + really need(s) + is + to 동사원형 / 명사",
+      "meaning": "~가 진짜 필요한 것은 …이다 — 핵심 필요나 해결책을 강조할 때 쓰는 패턴",
+      "example": "What this kitchen really needs is to have the cabinet hinges replaced — everything else can wait.",
+      "example_kr": "이 주방에서 진짜 필요한 건 수납장 경첩을 교체하는 거야 — 나머지는 기다려도 돼."
+    }
+  ],
+  "words": [
+    {
+      "word": "crevice",
+      "phonetic": "/ˈkrɛvɪs/",
+      "meaning": "(벽·바위 등의) 좁은 틈, 균열",
+      "example": "There were small crevices along the bathroom tiles where moisture had been building up for months.",
+      "example_kr": "욕실 타일을 따라 좁은 틈들이 있었고, 그곳에 몇 달 동안 습기가 쌓여 있었다."
+    },
+    {
+      "word": "haul off",
+      "phonetic": "/hɔːl ɒf/",
+      "meaning": "(쓰레기·폐기물 등을) 치워가다, 실어 나르다",
+      "example": "We hired a crew to haul off all the old furniture and debris before the renovation started.",
+      "example_kr": "리모델링을 시작하기 전에 오래된 가구와 잔해를 모두 치워갈 인부들을 고용했다."
+    },
+    {
+      "word": "bracket",
+      "phonetic": "/ˈbræk.ɪt/",
+      "meaning": "(선반·구조물을 지지하는) 브래킷, 꺾쇠; (범주·구간) 묶음",
+      "example": "Two of the shelf brackets were cracked, so the whole shelf was tilting to one side.",
+      "example_kr": "선반 브래킷 두 개가 금이 가서 선반 전체가 한쪽으로 기울어지고 있었다."
+    },
+    {
+      "word": "rezoning",
+      "phonetic": "/riːˈzoʊnɪŋ/",
+      "meaning": "(토지·지역의) 용도 변경, 재구획",
+      "example": "The neighborhood is going through rezoning, which could affect property values in the area.",
+      "example_kr": "그 동네는 용도 변경 과정 중에 있어서, 지역 내 부동산 가치에 영향을 미칠 수 있다."
+    },
+    {
+      "word": "tuck in",
+      "phonetic": "/tʌk ɪn/",
+      "meaning": "(가장자리·끝을) 집어넣다, 안으로 밀어넣다; 편히 자리 잡다",
+      "example": "Make sure you tuck in the edges of the drop cloth so paint doesn't get on the floor.",
+      "example_kr": "페인트가 바닥에 묻지 않도록 방수포 가장자리를 꼭 집어넣어 두세요."
+    }
+  ]
+}
