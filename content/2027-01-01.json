@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "He really gets to me.",
+      "meaning": "그 사람이 정말 나를 짜증나게/감정적으로 건드려. 누군가가 감정적으로 영향을 미칠 때 쓰는 구어체 표현.",
+      "example": "I try not to let it bother me, but honestly, he really gets to me sometimes.",
+      "example_kr": "신경 쓰지 않으려고 하는데, 솔직히 가끔 그 사람이 정말 나를 건드려."
+    },
+    {
+      "pattern": "I just can't get a read on her.",
+      "meaning": "그 사람의 속마음이나 감정을 도무지 파악하기 어렵다는 뜻의 구어 표현.",
+      "example": "We've hung out a few times, but I just can't get a read on her — she's so hard to figure out.",
+      "example_kr": "몇 번 같이 어울렸는데, 그 사람 속을 도무지 모르겠어. 파악이 너무 어려워."
+    },
+    {
+      "pattern": "That really hit close to home.",
+      "meaning": "(어떤 말이나 상황이) 나에게 너무 와닿는다, 뼈아프게 공감된다는 뜻의 구어 표현.",
+      "example": "When she talked about feeling invisible at work, that really hit close to home for me.",
+      "example_kr": "직장에서 투명인간 된 느낌이라고 했을 때, 그 말이 정말 나한테 너무 와닿았어."
+    },
+    {
+      "pattern": "주어 + strike(s) + 목적어 + as + 형용사/명사",
+      "meaning": "~가 …에게 (어떤 인상으로) 느껴지다, ~처럼 보이다. 첫인상이나 성격 묘사 시 자주 쓰임.",
+      "example": "She strikes me as someone who really knows what she wants in life.",
+      "example_kr": "그 사람은 나한테 자기 삶에서 뭘 원하는지 정말 잘 아는 사람처럼 느껴져."
+    },
+    {
+      "pattern": "주어 + have/has + a hard time + ~ing + , even when + 주어 + 동사",
+      "meaning": "~할 때조차도 …하기 힘들다. 습관적 어려움이나 감정 조절의 어려움을 묘사할 때 유용한 패턴.",
+      "example": "He has a hard time letting things go, even when he knows the argument is over.",
+      "example_kr": "다툼이 끝난 걸 알면서도 그는 일을 쉽게 놓아버리지 못해."
+    }
+  ],
+  "words": [
+    {
+      "word": "lash out",
+      "phonetic": "/læʃ aʊt/",
+      "meaning": "(말이나 행동으로) 격렬하게 반응하다, 화를 터뜨리다",
+      "example": "She didn't mean to lash out at him — she was just overwhelmed and exhausted.",
+      "example_kr": "그에게 화를 터뜨리려 한 건 아니었어. 그냥 너무 버겁고 지쳐 있었던 거야."
+    },
+    {
+      "word": "broach",
+      "phonetic": "/broʊtʃ/",
+      "meaning": "(꺼내기 민감한 주제를) 꺼내다, 처음으로 언급하다",
+      "example": "I wasn't sure how to broach the subject of money with him — it always felt awkward.",
+      "example_kr": "그에게 돈 얘기를 어떻게 꺼내야 할지 몰랐어. 항상 어색하게 느껴졌거든."
+    },
+    {
+      "word": "guile",
+      "phonetic": "/ɡaɪl/",
+      "meaning": "교활함, 술수, 간사함",
+      "example": "She managed to get what she wanted through guile rather than honest negotiation.",
+      "example_kr": "그녀는 솔직한 협상이 아니라 교활한 수완으로 원하는 걸 얻어냈어."
+    },
+    {
+      "word": "placate",
+      "phonetic": "/ˈpleɪkeɪt/",
+      "meaning": "(화난 사람을) 달래다, 누그러뜨리다",
+      "example": "He bought her flowers to placate her after their argument, but it didn't really work.",
+      "example_kr": "싸우고 나서 그는 그녀를 달래려고 꽃을 사줬는데, 별로 효과가 없었어."
+    },
+    {
+      "word": "rue",
+      "phonetic": "/ruː/",
+      "meaning": "후회하다, 뉘우치다 (격식 없이도 쓰임)",
+      "example": "She rued the day she ever trusted him with something so personal.",
+      "example_kr": "그렇게 개인적인 걸 그에게 믿고 맡겼던 날을 그녀는 후회했어."
+    }
+  ]
+}
