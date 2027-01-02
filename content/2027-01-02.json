@@ -1,0 +1,71 @@
+{
+  "patterns": [
+    {
+      "pattern": "That's not really my thing.",
+      "meaning": "그건 별로 내 취향이 아니야. / 나한테는 잘 안 맞아. (음식, 장소, 활동 등에 두루 쓰는 구어 표현)",
+      "example": "A: You wanna try the spicy tuna roll? B: Honestly, raw fish is not really my thing, but you go ahead.",
+      "example_kr": "A: 스파이시 참치롤 먹어볼래? B: 솔직히 날생선은 별로 내 취향이 아닌데, 너 먹어봐."
+    },
+    {
+      "pattern": "Can we take a look at the menu first?",
+      "meaning": "메뉴 먼저 봐도 될까요? (식당에서 자연스럽게 시간을 요청하는 표현)",
+      "example": "We just sat down — can we take a look at the menu first before you take our order?",
+      "example_kr": "방금 자리에 앉았거든요 — 주문 받기 전에 메뉴 먼저 봐도 될까요?"
+    },
+    {
+      "pattern": "I could really go for something light.",
+      "meaning": "뭔가 가벼운 걸 먹고 싶다. (특정 음식이 당길 때 쓰는 구어 표현)",
+      "example": "I skipped breakfast so I could really go for something light right now, like a salad or soup.",
+      "example_kr": "아침을 거렀더니 지금 샐러드나 수프 같은 가벼운 게 정말 당기네."
+    },
+    {
+      "pattern": "주어 + be동사 + supposed to + 동사원형, only to find (that) + 주어 + 동사",
+      "meaning": "~하기로 되어 있었는데, 막상 해보니 …라는 걸 알게 됐다. (기대와 다른 결과를 표현)",
+      "example": "We were supposed to get a table by the window, only to find that it had already been given to someone else.",
+      "example_kr": "창가 자리를 받기로 되어 있었는데, 막상 가보니 이미 다른 사람한테 내줬더라고요."
+    },
+    {
+      "pattern": "주어 + have/has + no sooner + sat down / arrived / ordered + than + 주어 + 동사(과거)",
+      "meaning": "~하자마자 곧바로 …했다. (두 사건이 거의 동시에 일어남을 강조하는 도치 구문)",
+      "example": "We had no sooner sat down than the waiter came over and started rattling off the specials.",
+      "example_kr": "자리에 앉자마자 웨이터가 와서 오늘의 스페셜 메뉴를 줄줄이 얘기하기 시작했어."
+    }
+  ],
+  "words": [
+    {
+      "word": "zest",
+      "phonetic": "/zɛst/",
+      "meaning": "열정, 활기; (레몬·오렌지 등의) 껍질 향, 풍미",
+      "example": "A little lemon zest on top really brightened up the whole dish.",
+      "example_kr": "위에 레몬 껍질을 조금 얹었더니 요리 전체가 확 살아났다."
+    },
+    {
+      "word": "banter",
+      "phonetic": "/ˈbæntər/",
+      "meaning": "가볍고 유쾌한 농담, 재치 있는 말장난",
+      "example": "The server had great banter with the regulars, which made the whole dining experience fun.",
+      "example_kr": "그 서버는 단골손님들과 유쾌한 농담을 잘 주고받아서 식사 자체가 즐거워졌다."
+    },
+    {
+      "word": "stale",
+      "phonetic": "/steɪl/",
+      "meaning": "(음식이) 신선하지 않은, 눅눅해진, 오래된",
+      "example": "The bread tasted a little stale, so I asked if they could bring a fresh basket.",
+      "example_kr": "빵이 좀 눅눅한 맛이 나서 새 바구니로 가져다줄 수 있냐고 물어봤다."
+    },
+    {
+      "word": "chew out",
+      "phonetic": "/tʃuː aʊt/",
+      "meaning": "(구어) 심하게 혼내다, 꾸짖다",
+      "example": "The manager chewed out the kitchen staff after several orders came out completely wrong.",
+      "example_kr": "주문 여러 개가 완전히 잘못 나온 뒤 매니저가 주방 직원들을 된통 혼냈다."
+    },
+    {
+      "word": "scarf down",
+      "phonetic": "/skɑːrf daʊn/",
+      "meaning": "(음식을) 허겁지겁 먹다, 빨리 먹어 치우다",
+      "example": "We only had twenty minutes for lunch, so I just scarfed down a sandwich at my desk.",
+      "example_kr": "점심시간이 20분밖에 없어서 자리에서 샌드위치를 허겁지겁 먹어 치웠다."
+    }
+  ]
+}
